@@ -1,10 +1,10 @@
 <!doctype html>
-<html lang="es">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#10110f">
-<meta name="description" content="Un archivo independiente para descubrir discos de metal: death, black, thrash, doom, grind y todo lo que vive bajo tierra.">
+<meta name="description" content="An independent metal record archive for discovering death, black, thrash, doom, grind, and everything that thrives underground.">
 <title>METALLER — The Underground Record Index</title>
 <style>
 :root{
@@ -202,12 +202,12 @@ button.tag:hover{border-color:var(--acid);color:var(--acid)}
 <body>
 <header class="topbar">
   <div class="wrap topbar-inner">
-    <a class="brand" href="#top" aria-label="Metaller, volver al inicio">
+    <a class="brand" href="#top" aria-label="Metaller, back to top">
       <span class="brand-mark">M//</span>
       <span><span class="brand-name">METALLER</span><span class="brand-sub">The underground record index</span></span>
     </a>
-    <nav class="nav" aria-label="Navegación principal">
-      <a href="#archive">Archivo</a><a href="#about">Manifiesto</a><a class="nav-cta" href="#archive">Empieza a excavar ↘</a>
+    <nav class="nav" aria-label="Primary navigation">
+      <a href="#archive">Archive</a><a href="#about">Manifesto</a><a class="nav-cta" href="#archive">Start digging ↘</a>
     </nav>
   </div>
 </header>
@@ -216,13 +216,13 @@ button.tag:hover{border-color:var(--acid);color:var(--acid)}
     <div>
       <div class="eyebrow">No algorithms. Just riffs.</div>
       <h1>Find your next<br><span>obsession.</span></h1>
-      <p class="hero-copy">Un archivo vivo de discos para perderse bajo tierra. <strong>Death, black, thrash, doom, grind</strong> y todas las mutaciones oscuras que merecen sonar más alto. Busca por banda, filtra por año o deja que el caos decida.</p>
+      <p class="hero-copy">A living record archive to get lost underground. <strong>Death, black, thrash, doom, grind</strong> and every dark mutation that deserves to be played louder. Search by band, filter by release year, or let chaos decide.</p>
     </div>
     <aside class="hero-side">
-      <div class="hero-side-label">La colección / edición independiente</div>
+      <div class="hero-side-label">The collection / independent edition</div>
       <div class="hero-side-big"><span id="hero-count">185</span> <span>LPs</span></div>
-      <p>Un punto de partida para escuchar algo que todavía no conocías.</p>
-      <div class="button-row"><button class="btn btn-primary" id="surprise-btn">✳ Sorpréndeme</button><a class="btn" href="#archive">Abrir archivo ↓</a></div>
+      <p>A starting point for listening to something you have not discovered yet.</p>
+      <div class="button-row"><button class="btn btn-primary" id="surprise-btn">✳ Surprise me</button><a class="btn" href="#archive">Open archive ↓</a></div>
     </aside>
   </div>
 </section>
@@ -230,36 +230,36 @@ button.tag:hover{border-color:var(--acid);color:var(--acid)}
 <main class="wrap" id="archive">
   <div class="section-head">
     <div><div class="section-kicker">Vol. 001 / The record library</div><h2 class="section-title">The <em>archive</em></h2></div>
-    <div class="catalog-meta"><strong id="genre-count">—</strong>subgéneros y etiquetas</div>
+    <div class="catalog-meta"><strong id="genre-count">—</strong>subgenres and tags</div>
   </div>
   <div class="archive-layout">
-    <aside class="filters" aria-label="Filtros del archivo">
+    <aside class="filters" aria-label="Archive filters">
       <div class="filters-top"><div class="filters-title">Tune the noise</div><button id="reset-filters" class="text-button">Reset ↺</button></div>
-      <div class="field"><label for="genre-filter">Subgénero / etiqueta</label><select id="genre-filter"><option value="all">Todos los subgéneros</option></select></div>
-      <div class="field"><label for="platform-filter">Escuchar en</label><select id="platform-filter"><option value="all">Cualquier plataforma</option></select></div>
-      <div class="field"><span class="field-label">Año de publicación</span><div class="year-fields"><input id="year-from" type="number" min="1900" max="2100" placeholder="Desde" aria-label="Año desde"><input id="year-to" type="number" min="1900" max="2100" placeholder="Hasta" aria-label="Año hasta"></div><p class="filter-hint" id="year-hint">Explora desde los clásicos hasta lo recién publicado.</p></div>
-      <div class="field"><label for="sort-select">Ordenar por</label><select id="sort-select"><option value="artist-asc">Banda · A → Z</option><option value="artist-desc">Banda · Z → A</option><option value="album-asc">Disco · A → Z</option><option value="album-desc">Disco · Z → A</option><option value="year-newest">Año · más reciente</option><option value="year-oldest">Año · más antiguo</option><option value="genres-most">Más etiquetas</option><option value="links-most">Más opciones de escucha</option><option value="random">Aleatorio / caos</option></select></div>
-      <div class="toggle-row"><span>Mostrar solo mi crate <span id="crate-count">(0)</span></span><label class="switch" aria-label="Mostrar solo discos guardados"><input id="crate-only" type="checkbox"><span></span></label></div>
-      <div class="filter-foot"><span>Coincidencias</span><strong id="filter-count">—</strong></div>
+      <div class="field"><label for="genre-filter">Subgenre / tag</label><select id="genre-filter"><option value="all">All subgenres</option></select></div>
+      <div class="field"><label for="platform-filter">Listen on</label><select id="platform-filter"><option value="all">Any platform</option></select></div>
+      <div class="field"><span class="field-label">Release year</span><div class="year-fields"><input id="year-from" type="number" min="1900" max="2100" placeholder="From" aria-label="Release year from"><input id="year-to" type="number" min="1900" max="2100" placeholder="To" aria-label="Release year to"></div><p class="filter-hint" id="year-hint">Explore everything from classics to brand-new releases.</p></div>
+      <div class="field"><label for="sort-select">Sort by</label><select id="sort-select"><option value="artist-asc">Artist · A → Z</option><option value="artist-desc">Artist · Z → A</option><option value="album-asc">Album · A → Z</option><option value="album-desc">Album · Z → A</option><option value="year-newest">Release year · newest</option><option value="year-oldest">Release year · oldest</option><option value="genres-most">Most tags</option><option value="links-most">Most listening options</option><option value="random">Random / chaos</option></select></div>
+      <div class="toggle-row"><span>Show my crate only <span id="crate-count">(0)</span></span><label class="switch" aria-label="Show saved albums only"><input id="crate-only" type="checkbox"><span></span></label></div>
+      <div class="filter-foot"><span>Matches</span><strong id="filter-count">—</strong></div>
     </aside>
-    <section class="results" aria-label="Resultados del archivo">
+    <section class="results" aria-label="Archive results">
       <div class="toolbar">
-        <label class="searchbox"><span class="search-icon" aria-hidden="true">⌕</span><input id="search-input" type="search" placeholder="Busca banda, disco, año o etiqueta…" autocomplete="off" aria-label="Buscar en el archivo"></label>
-        <div class="toolbar-right"><button class="btn" id="shuffle-btn" title="Barajar resultados">⤨ Barajar</button><div class="view-switch" aria-label="Tipo de vista"><button id="grid-view" class="active" aria-label="Vista de portadas" title="Vista de portadas">▦</button><button id="list-view" aria-label="Vista de lista" title="Vista de lista">☷</button></div></div>
+        <label class="searchbox"><span class="search-icon" aria-hidden="true">⌕</span><input id="search-input" type="search" placeholder="Search band, album, year, or tag…" autocomplete="off" aria-label="Search the archive"></label>
+        <div class="toolbar-right"><button class="btn" id="shuffle-btn" title="Shuffle results">⤨ Shuffle</button><div class="view-switch" aria-label="View mode"><button id="grid-view" class="active" aria-label="Cover grid view" title="Cover grid view">▦</button><button id="list-view" aria-label="List view" title="List view">☷</button></div></div>
       </div>
-      <div class="result-summary"><span>Mostrando <strong id="showing-count">0</strong> de <strong id="total-count">0</strong> discos</span><div class="active-filters" id="active-filters"></div></div>
-      <div id="album-container"><div class="loading-state"><div class="state-symbol">M//</div><h3>Preparando el amplificador…</h3><p>Estamos cargando los discos del archivo.</p></div></div>
-      <div class="load-wrap" id="load-wrap" hidden><button class="btn btn-primary" id="load-more">Cargar más discos ↓</button><div class="load-note" id="load-note"></div></div>
+      <div class="result-summary"><span>Showing <strong id="showing-count">0</strong> of <strong id="total-count">0</strong> albums</span><div class="active-filters" id="active-filters"></div></div>
+      <div id="album-container"><div class="loading-state"><div class="state-symbol">M//</div><h3>Warming up the amp…</h3><p>Loading albums from the archive.</p></div></div>
+      <div class="load-wrap" id="load-wrap" hidden><button class="btn btn-primary" id="load-more">Load more albums ↓</button><div class="load-note" id="load-note"></div></div>
     </section>
   </div>
   <section class="bottom-callout" id="about">
     <div><div class="callout-label">A small manifesto for loud music</div><h2>Listen curious.<br>Dig without permission.</h2></div>
-    <button class="btn" id="manifesto-random">Déjate llevar ↗</button>
+    <button class="btn" id="manifesto-random">Take me somewhere ↗</button>
   </section>
 </main>
-<footer class="footer"><div class="wrap footer-inner"><div><div class="footer-brand">METALLER <span>M//</span></div><p>Hecho para descubrir música, no para perseguir tendencias.<br>Portadas y enlaces pertenecen a sus respectivas plataformas y artistas.</p></div><div class="footer-links"><a href="#top">Volver arriba ↑</a><a href="#archive">Explorar discos</a><a href="https://pephorror666.github.io/" target="_blank" rel="noopener noreferrer">Pep Horror ↗</a></div></div></footer>
+<footer class="footer"><div class="wrap footer-inner"><div><div class="footer-brand">METALLER <span>M//</span></div><p>Built to discover music, not chase trends.<br>Artwork and links belong to their respective platforms and artists.</p></div><div class="footer-links"><a href="#top">Back to top ↑</a><a href="#archive">Explore albums</a><a href="https://pephorror666.github.io/" target="_blank" rel="noopener noreferrer">Pep Horror ↗</a></div></div></footer>
 <div class="modal-backdrop" id="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-artist">
-  <div class="modal" id="album-modal"><button class="modal-close" id="modal-close" aria-label="Cerrar ficha">×</button><div id="modal-content"></div></div>
+  <div class="modal" id="album-modal"><button class="modal-close" id="modal-close" aria-label="Close album details">×</button><div id="modal-content"></div></div>
 </div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script>
@@ -281,14 +281,14 @@ button.tag:hover{border-color:var(--acid);color:var(--acid)}
 
   function safeText(value) { return String(value ?? ''); }
   function escapeHtml(value) { return safeText(value).replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch])); }
-  function norm(value) { return safeText(value).toLocaleLowerCase('es').normalize('NFD').replace(/[\u0300-\u036f]/g, '').trim(); }
+  function norm(value) { return safeText(value).toLocaleLowerCase('en').normalize('NFD').replace(/[\u0300-\u036f]/g, '').trim(); }
   function validUrl(value) { try { const u = new URL(value); return ['http:','https:'].includes(u.protocol) ? u.href : ''; } catch { return ''; } }
   function keyFor(album) { return [norm(album.artist), norm(album.album), safeText(album.year)].join('::'); }
   function makeTagLabel(tag) {
     const clean = safeText(tag).trim().replace(/^#+/, '').replace(/\s+/g, ' ');
     const special = {'nwobhm':'NWOBHM','nwothm':'NWOTHM','usbm':'USBM','uk':'UK','prog':'Prog','melodeath':'Melodeath','postmetal':'Post-metal','brutaldeath':'Brutal death','deathdoom':'Death doom'};
     if (special[norm(clean)]) return special[norm(clean)];
-    return clean.split(' ').map(part => part ? part.charAt(0).toLocaleUpperCase('es') + part.slice(1) : '').join(' ');
+    return clean.split(' ').map(part => part ? part.charAt(0).toLocaleUpperCase('en') + part.slice(1) : '').join(' ');
   }
   function normalizeTags(tags) {
     const parts = [];
@@ -313,8 +313,8 @@ button.tag:hover{border-color:var(--acid);color:var(--acid)}
     cover = validUrl(cover);
     if (cover && !/\.(jpe?g|png|webp|gif)(\?.*)?$/i.test(new URL(cover).pathname) && /open\.spotify\.com|tidal\.com\/album/i.test(cover)) cover = '';
     return {
-      artist: safeText(item.artist).trim() || 'Artista desconocido',
-      album: safeText(item.album).trim() || 'Disco sin título',
+      artist: safeText(item.artist).trim() || 'Unknown artist',
+      album: safeText(item.album).trim() || 'Untitled album',
       year: /^\d{4}$/.test(safeText(item.year).trim()) ? Number(item.year) : null,
       tags: normalizeTags(item.tags), cover, links, sourceIndex: index
     };
@@ -326,7 +326,7 @@ button.tag:hover{border-color:var(--acid);color:var(--acid)}
   }
   function saveFavorites() {
     try { localStorage.setItem('metaller-crate-v1', JSON.stringify([...state.favorites])); }
-    catch { showToast('El navegador no permite guardar el crate'); }
+    catch { showToast('This browser does not allow saving the crate'); }
     updateCrateCount();
   }
   function updateCrateCount() {
@@ -349,16 +349,16 @@ button.tag:hover{border-color:var(--acid);color:var(--acid)}
       if (album.year) { minYear = Math.min(minYear, album.year); maxYear = Math.max(maxYear, album.year); }
     });
     const genreEntries = [...counts.entries()].sort((a,b) => b[1].count - a[1].count || a[1].label.localeCompare(b[1].label));
-    els.genre.innerHTML = '<option value="all">Todos los subgéneros</option>' + genreEntries.map(([key,item]) => `<option value="${escapeHtml(key)}">${escapeHtml(item.label)} · ${item.count}</option>`).join('');
-    els.platform.innerHTML = '<option value="all">Cualquier plataforma</option>' + [...platforms.entries()].sort((a,b) => a[0].localeCompare(b[0])).map(([name,count]) => `<option value="${escapeHtml(norm(name))}">${escapeHtml(name)} · ${count}</option>`).join('');
+    els.genre.innerHTML = '<option value="all">All subgenres</option>' + genreEntries.map(([key,item]) => `<option value="${escapeHtml(key)}">${escapeHtml(item.label)} · ${item.count}</option>`).join('');
+    els.platform.innerHTML = '<option value="all">Any platform</option>' + [...platforms.entries()].sort((a,b) => a[0].localeCompare(b[0])).map(([name,count]) => `<option value="${escapeHtml(norm(name))}">${escapeHtml(name)} · ${count}</option>`).join('');
     els.genreCount.textContent = counts.size;
     els.heroCount.textContent = state.albums.length;
     els.yearFrom.min = els.yearTo.min = Number.isFinite(minYear) ? minYear : 1900;
     els.yearFrom.max = els.yearTo.max = Number.isFinite(maxYear) ? maxYear : 2100;
-    els.yearHint.textContent = Number.isFinite(minYear) ? `La colección va de ${minYear} a ${maxYear}.` : 'Sin años de publicación disponibles.';
+    els.yearHint.textContent = Number.isFinite(minYear) ? `The collection spans ${minYear} to ${maxYear}.` : 'No release years available.';
   }
   function sortAlbums(list) {
-    const byText = (a,b,field) => norm(a[field]).localeCompare(norm(b[field]), 'es', {numeric:true, sensitivity:'base'});
+    const byText = (a,b,field) => norm(a[field]).localeCompare(norm(b[field]), 'en', {numeric:true, sensitivity:'base'});
     switch (els.sort.value) {
       case 'artist-desc': return list.sort((a,b) => byText(b,a,'artist') || byText(a,b,'album'));
       case 'album-asc': return list.sort((a,b) => byText(a,b,'album') || byText(a,b,'artist'));
@@ -391,17 +391,17 @@ button.tag:hover{border-color:var(--acid);color:var(--acid)}
   }
   function renderActiveFilters() {
     const pills = [];
-    if (els.search.value.trim()) pills.push(`Busca: ${els.search.value.trim()}`);
-    if (els.genre.value !== 'all') pills.push(els.genre.options[els.genre.selectedIndex]?.textContent.split(' · ')[0] || 'Subgénero');
-    if (els.platform.value !== 'all') pills.push(els.platform.options[els.platform.selectedIndex]?.textContent.split(' · ')[0] || 'Plataforma');
-    if (els.yearFrom.value) pills.push(`Desde ${els.yearFrom.value}`);
-    if (els.yearTo.value) pills.push(`Hasta ${els.yearTo.value}`);
-    if (els.crateOnly.checked) pills.push('Mi crate');
+    if (els.search.value.trim()) pills.push(`Search: ${els.search.value.trim()}`);
+    if (els.genre.value !== 'all') pills.push(els.genre.options[els.genre.selectedIndex]?.textContent.split(' · ')[0] || 'Subgenre');
+    if (els.platform.value !== 'all') pills.push(els.platform.options[els.platform.selectedIndex]?.textContent.split(' · ')[0] || 'Platform');
+    if (els.yearFrom.value) pills.push(`From ${els.yearFrom.value}`);
+    if (els.yearTo.value) pills.push(`To ${els.yearTo.value}`);
+    if (els.crateOnly.checked) pills.push('My crate');
     els.activeFilters.innerHTML = pills.slice(0,3).map(p => `<span class="active-pill">${escapeHtml(p)}</span>`).join('');
   }
   function artworkMarkup(album, extraClass='') {
     const initials = safeText(album.artist).trim().split(/\s+/).slice(0,2).map(s => s[0] || '').join('').toUpperCase() || 'M//';
-    const image = album.cover ? `<img class="cover-img ${extraClass}" src="${escapeHtml(album.cover)}" alt="Portada de ${escapeHtml(album.artist)} — ${escapeHtml(album.album)}" loading="lazy" decoding="async">` : '';
+    const image = album.cover ? `<img class="cover-img ${extraClass}" src="${escapeHtml(album.cover)}" alt="Album cover: ${escapeHtml(album.artist)} — ${escapeHtml(album.album)}" loading="lazy" decoding="async">` : '';
     return `${image}<div class="cover-placeholder"><b>${escapeHtml(initials)}</b><small>No cover / still loud</small></div>`;
   }
   function cardMarkup(album) {
@@ -411,19 +411,38 @@ button.tag:hover{border-color:var(--acid);color:var(--acid)}
     const shownTags = album.tags.slice(0,3);
     return `<article class="album-card" data-key="${escapeHtml(key)}">
       <div class="cover-frame${album.cover ? '' : ' is-fallback'}">${artworkMarkup(album)}
-        <span class="cover-sticker">${album.year || 'N/D'}</span>
-        <button class="fav-btn${saved ? ' is-saved' : ''}" data-action="favorite" data-key="${escapeHtml(key)}" aria-label="${saved ? 'Quitar de mi crate' : 'Guardar en mi crate'}" aria-pressed="${saved}">${saved ? '♥' : '♡'}</button>
+        <span class="cover-sticker">${album.year || 'N/A'}</span>
+        <button class="fav-btn${saved ? ' is-saved' : ''}" data-action="favorite" data-key="${escapeHtml(key)}" aria-label="${saved ? 'Remove from my crate' : 'Save to my crate'}" aria-pressed="${saved}">${saved ? '♥' : '♡'}</button>
       </div>
       <div class="card-content"><h3 class="card-artist">${escapeHtml(album.artist)}</h3><p class="card-album">${escapeHtml(album.album)}</p>
-        <div class="card-meta"><span class="year">${album.year || 'Año desconocido'}</span><span class="dot">✳</span><span>${album.links.length} ${album.links.length === 1 ? 'enlace' : 'enlaces'}</span></div>
-        <div class="tags">${shownTags.map(tag => `<button class="tag" data-action="genre" data-genre="${escapeHtml(tag.key)}" title="Filtrar por ${escapeHtml(tag.label)}">${escapeHtml(tag.label)}</button>`).join('')}${album.tags.length > 3 ? `<span class="tag more">+${album.tags.length-3}</span>` : ''}</div>
-        <div class="card-actions"><button data-action="details" data-key="${escapeHtml(key)}">Ficha ↗</button>${primary ? `<a class="listen" href="${escapeHtml(primary.url)}" target="_blank" rel="noopener noreferrer" aria-label="Abrir ${escapeHtml(primary.service)} para ${escapeHtml(album.artist)}">Escuchar ↗</a>` : '<button data-action="details" data-key="'+escapeHtml(key)+'">Descubrir ↗</button>'}</div>
+        <div class="card-meta"><span class="year">${album.year || 'Year unknown'}</span><span class="dot">✳</span><span>${album.links.length} ${album.links.length === 1 ? 'link' : 'links'}</span></div>
+        <div class="tags">${shownTags.map(tag => `<button class="tag" data-action="genre" data-genre="${escapeHtml(tag.key)}" title="Filter by ${escapeHtml(tag.label)}">${escapeHtml(tag.label)}</button>`).join('')}${album.tags.length > 3 ? `<span class="tag more">+${album.tags.length-3}</span>` : ''}</div>
+        <div class="card-actions"><button data-action="details" data-key="${escapeHtml(key)}">Details ↗</button>${primary ? `<a class="listen" href="${escapeHtml(primary.url)}" target="_blank" rel="noopener noreferrer" aria-label="Open ${escapeHtml(primary.service)} for ${escapeHtml(album.artist)}">Listen ↗</a>` : '<button data-action="details" data-key="'+escapeHtml(key)+'">Discover ↗</button>'}</div>
       </div></article>`;
   }
   function bindImages(scope) {
     scope.querySelectorAll('.cover-img').forEach(img => {
-      img.addEventListener('error', () => { const frame = img.closest('.cover-frame') || img.closest('.modal-art'); if (frame) { frame.classList.add('is-fallback'); frame.classList.remove('has-image'); } img.remove(); }, { once:true });
-      const frame = img.closest('.modal-art'); if (frame) frame.classList.add('has-image');
+      const frame = img.closest('.cover-frame') || img.closest('.modal-art');
+      const showArtwork = () => {
+        if (frame && frame.classList.contains('modal-art')) {
+          frame.classList.add('has-image');
+          frame.classList.remove('is-fallback');
+        }
+      };
+      const showFallback = () => {
+        if (frame) {
+          frame.classList.add('is-fallback');
+          frame.classList.remove('has-image');
+        }
+        img.remove();
+      };
+      img.addEventListener('load', showArtwork, { once:true });
+      img.addEventListener('error', showFallback, { once:true });
+      // Cached images may finish loading before the listeners are attached.
+      if (img.complete) {
+        if (img.naturalWidth > 0) showArtwork();
+        else showFallback();
+      }
     });
   }
   function render() {
@@ -436,7 +455,7 @@ button.tag:hover{border-color:var(--acid);color:var(--acid)}
     updateCrateCount();
     renderActiveFilters();
     if (!total) {
-      els.container.innerHTML = `<div class="empty-state"><div class="state-symbol">Ø</div><h3>No riffs found</h3><p>No hay discos que coincidan con esta combinación de filtros. Prueba otra búsqueda, cambia de subgénero o limpia los filtros.</p><button class="btn btn-primary" id="empty-reset">Limpiar filtros ↺</button></div>`;
+      els.container.innerHTML = `<div class="empty-state"><div class="state-symbol">Ø</div><h3>No riffs found</h3><p>No albums match this combination of filters. Try another search, choose a different subgenre, or reset the filters.</p><button class="btn btn-primary" id="empty-reset">Reset filters ↺</button></div>`;
       $('#empty-reset').addEventListener('click', resetFilters);
       els.loadWrap.hidden = true;
       return;
@@ -450,12 +469,12 @@ button.tag:hover{border-color:var(--acid);color:var(--acid)}
       if (action === 'genre') { event.preventDefault(); els.genre.value = button.dataset.genre; state.visibleCount = PAGE_SIZE; render(); document.querySelector('#archive').scrollIntoView({behavior:'smooth',block:'start'}); }
     }));
     els.loadWrap.hidden = total <= visible.length;
-    els.loadNote.textContent = total > visible.length ? `${total - visible.length} discos más en la excavación` : 'Has llegado al fondo del pozo.';
-    els.loadMore.textContent = `Cargar más discos ↓ (${Math.min(PAGE_SIZE,total-visible.length)})`;
+    els.loadNote.textContent = total > visible.length ? `${total - visible.length} more albums waiting to be unearthed` : 'You have reached the bottom of the pit.';
+    els.loadMore.textContent = `Load more albums ↓ (${Math.min(PAGE_SIZE,total-visible.length)})`;
   }
   function toggleFavorite(key) {
-    if (state.favorites.has(key)) { state.favorites.delete(key); showToast('Quitado del crate'); }
-    else { state.favorites.add(key); showToast('Guardado en tu crate ♥'); }
+    if (state.favorites.has(key)) { state.favorites.delete(key); showToast('Removed from your crate'); }
+    else { state.favorites.add(key); showToast('Saved to your crate ♥'); }
     saveFavorites(); render();
   }
   function resetFilters() {
@@ -472,10 +491,10 @@ button.tag:hover{border-color:var(--acid);color:var(--acid)}
     state.activeAlbum = key;
     const saved = state.favorites.has(key);
     const initials = safeText(album.artist).trim().split(/\s+/).slice(0,2).map(s => s[0] || '').join('').toUpperCase() || 'M//';
-    const tags = album.tags.length ? album.tags.map(tag => `<span class="tag">${escapeHtml(tag.label)}</span>`).join('') : '<span class="tag">Sin etiquetas</span>';
-    const links = album.links.length ? album.links.map(link => `<a href="${escapeHtml(link.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(link.service)} ↗</a>`).join('') : '<span class="filter-hint">No hay enlaces de escucha disponibles para este disco.</span>';
-    const art = album.cover ? `<img src="${escapeHtml(album.cover)}" alt="Portada de ${escapeHtml(album.artist)} — ${escapeHtml(album.album)}">` : '';
-    els.modalContent.innerHTML = `<div class="modal-grid"><div class="modal-art${album.cover ? '' : ''}">${art}<div class="cover-placeholder"><b>${escapeHtml(initials)}</b><small>No cover / still loud</small></div></div><div class="modal-info"><div class="modal-label">Archivo METALLER / ficha del disco</div><h2 id="modal-artist">${escapeHtml(album.artist)}</h2><h3>${escapeHtml(album.album)}</h3><div class="modal-year">${album.year || 'Año desconocido'} <span style="color:var(--red)">/</span> ${album.links.length} ${album.links.length === 1 ? 'plataforma' : 'plataformas'}</div><div class="modal-section-label">Géneros y etiquetas</div><div class="modal-tags">${tags}</div><div class="modal-section-label">Encuentra el disco</div><div class="modal-links">${links}</div><div class="modal-actions"><button class="btn ${saved ? '' : 'btn-primary'}" id="modal-favorite">${saved ? '♥ En tu crate' : '♡ Guardar en mi crate'}</button><button class="btn" id="modal-close-bottom">Cerrar ×</button></div></div></div>`;
+    const tags = album.tags.length ? album.tags.map(tag => `<span class="tag">${escapeHtml(tag.label)}</span>`).join('') : '<span class="tag">No tags</span>';
+    const links = album.links.length ? album.links.map(link => `<a href="${escapeHtml(link.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(link.service)} ↗</a>`).join('') : '<span class="filter-hint">No listening links are available for this album.</span>';
+    const art = album.cover ? `<img class="cover-img" src="${escapeHtml(album.cover)}" alt="Album cover: ${escapeHtml(album.artist)} — ${escapeHtml(album.album)}" loading="eager" decoding="async">` : '';
+    els.modalContent.innerHTML = `<div class="modal-grid"><div class="modal-art${album.cover ? '' : ''}">${art}<div class="cover-placeholder"><b>${escapeHtml(initials)}</b><small>No cover / still loud</small></div></div><div class="modal-info"><div class="modal-label">METALLER ARCHIVE / ALBUM DETAILS</div><h2 id="modal-artist">${escapeHtml(album.artist)}</h2><h3>${escapeHtml(album.album)}</h3><div class="modal-year">${album.year || 'Year unknown'} <span style="color:var(--red)">/</span> ${album.links.length} ${album.links.length === 1 ? 'platform' : 'platforms'}</div><div class="modal-section-label">GENRES & TAGS</div><div class="modal-tags">${tags}</div><div class="modal-section-label">FIND THIS ALBUM</div><div class="modal-links">${links}</div><div class="modal-actions"><button class="btn ${saved ? '' : 'btn-primary'}" id="modal-favorite">${saved ? '♥ In your crate' : '♡ Save to my crate'}</button><button class="btn" id="modal-close-bottom">Close ×</button></div></div></div>`;
     bindImages(els.modalContent);
     const modalArt = els.modalContent.querySelector('.modal-art');
     const modalImg = modalArt.querySelector('img');
@@ -497,7 +516,7 @@ button.tag:hover{border-color:var(--acid);color:var(--acid)}
   [els.genre,els.platform,els.yearFrom,els.yearTo,els.crateOnly].forEach(el => el.addEventListener('input', onFilterChange));
   els.sort.addEventListener('change', () => { if (els.sort.value === 'random') shuffleRanks(); state.visibleCount = PAGE_SIZE; render(); });
   els.reset.addEventListener('click', resetFilters);
-  els.shuffle.addEventListener('click', () => { shuffleRanks(); els.sort.value = 'random'; state.visibleCount = PAGE_SIZE; render(); showToast('El archivo está barajado'); });
+  els.shuffle.addEventListener('click', () => { shuffleRanks(); els.sort.value = 'random'; state.visibleCount = PAGE_SIZE; render(); showToast('Archive shuffled'); });
   els.surprise.addEventListener('click', surprise);
   els.manifestoRandom.addEventListener('click', surprise);
   els.loadMore.addEventListener('click', () => { state.visibleCount += PAGE_SIZE; render(); });
@@ -514,12 +533,12 @@ button.tag:hover{border-color:var(--acid);color:var(--acid)}
       if (!response.ok) throw new Error(`HTTP ${response.status}`);
       const payload = await response.json();
       const sourceAlbums = Array.isArray(payload) ? payload : payload.albums;
-      if (!Array.isArray(sourceAlbums)) throw new Error('El JSON debe contener una lista "albums".');
+      if (!Array.isArray(sourceAlbums)) throw new Error('The JSON must contain an "albums" array.');
       state.albums = sourceAlbums.map(normalizeAlbum).filter(album => album.artist && album.album);
       shuffleRanks(); buildFilterOptions(); render();
     } catch (error) {
       console.error('Metaller archive loading error:', error);
-      els.container.innerHTML = `<div class="error-state"><div class="state-symbol">!</div><h3>No se pudo cargar el archivo</h3><p>Comprueba que el archivo HTML y <strong>metaller_backup.json</strong> están en la misma carpeta y que la web se sirve mediante HTTP/HTTPS. Si abres el HTML con doble clic, el navegador puede bloquear la carga del JSON.</p><p style="color:#c8c9bd">Para probarlo en tu ordenador: <code>python3 -m http.server 8000</code> y visita <code>http://localhost:8000</code>.</p><button class="btn btn-primary" id="retry-load">Intentar de nuevo ↻</button></div>`;
+      els.container.innerHTML = `<div class="error-state"><div class="state-symbol">!</div><h3>Could not load the archive</h3><p>Make sure the HTML file and <strong>metaller_backup.json</strong> are in the same folder and that the site is served over HTTP/HTTPS. If you open the HTML by double-clicking it, your browser may block the JSON request.</p><p style="color:#c8c9bd">To test locally, run <code>python3 -m http.server 8000</code> in that folder and visit <code>http://localhost:8000</code>.</p><button class="btn btn-primary" id="retry-load">Try again ↻</button></div>`;
       $('#retry-load').addEventListener('click', () => init());
       els.heroCount.textContent = '—'; els.genreCount.textContent = '—'; els.filterCount.textContent = '0'; els.showing.textContent = '0'; els.total.textContent = '0';
     }
