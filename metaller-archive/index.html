@@ -1,0 +1,531 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#10110f">
+<meta name="description" content="Un archivo independiente para descubrir discos de metal: death, black, thrash, doom, grind y todo lo que vive bajo tierra.">
+<title>METALLER — The Underground Record Index</title>
+<style>
+:root{
+  --ink:#10110f;--ink-2:#171916;--ink-3:#20231e;--paper:#e9e5d9;--muted:#a6a79b;
+  --acid:#d5ff3f;--red:#e43a2f;--line:rgba(233,229,217,.15);--line-strong:rgba(233,229,217,.30);
+  --font-display:Impact,Haettenschweiler,"Arial Narrow Bold",sans-serif;
+  --font-body:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  --shadow:0 20px 60px rgba(0,0,0,.32);--radius:3px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:92px}
+body{margin:0;background:var(--ink);color:var(--paper);font-family:var(--font-body);line-height:1.45;min-width:320px}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;opacity:.19;background-image:radial-gradient(rgba(233,229,217,.22) .6px,transparent .6px);background-size:5px 5px;mask-image:linear-gradient(to bottom,black,transparent 70%)}
+a{color:inherit;text-decoration:none}
+button,input,select{font:inherit}
+button{cursor:pointer}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--acid);outline-offset:3px}
+::selection{background:var(--acid);color:var(--ink)}
+.wrap{width:min(1440px,calc(100% - 44px));margin-inline:auto}
+.topbar{height:74px;border-bottom:1px solid var(--line);display:flex;align-items:center;position:sticky;top:0;z-index:30;background:rgba(16,17,15,.92);backdrop-filter:blur(16px)}
+.topbar-inner{display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand{display:flex;align-items:center;gap:11px;min-width:0}
+.brand-mark{height:42px;width:42px;display:grid;place-items:center;background:var(--acid);color:var(--ink);font:900 23px/1 var(--font-display);clip-path:polygon(0 0,100% 0,100% 74%,74% 100%,0 100%);letter-spacing:-2px}
+.brand-name{font:900 25px/.88 var(--font-display);letter-spacing:1px;display:block}
+.brand-sub{font-size:9px;letter-spacing:2px;text-transform:uppercase;color:var(--muted);display:block;margin-top:6px}
+.nav{display:flex;align-items:center;gap:23px;font-size:11px;font-weight:800;letter-spacing:1.4px;text-transform:uppercase;color:#b8baae}
+.nav a:hover{color:var(--acid)}
+.nav-cta{padding:10px 13px;border:1px solid var(--line-strong);color:var(--paper)!important}
+.nav-cta:hover{background:var(--acid);border-color:var(--acid);color:var(--ink)!important}
+.hero{padding:51px 0 34px;border-bottom:1px solid var(--line);position:relative;overflow:hidden}
+.hero::after{content:"M//";position:absolute;right:-1.8vw;top:-47px;font:900 clamp(180px,26vw,390px)/.9 var(--font-display);letter-spacing:-.08em;color:rgba(233,229,217,.025);pointer-events:none;white-space:nowrap;transform:rotate(-8deg)}
+.eyebrow{display:flex;align-items:center;gap:10px;color:var(--acid);font-size:10px;font-weight:900;letter-spacing:2.6px;text-transform:uppercase}
+.eyebrow::before{content:"";width:27px;height:2px;background:var(--acid)}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(270px,.65fr);gap:45px;align-items:end;position:relative;z-index:1}
+.hero h1{font:900 clamp(60px,10vw,145px)/.78 var(--font-display);letter-spacing:-.055em;text-transform:uppercase;margin:27px 0 24px;max-width:890px}
+.hero h1 span{display:block;color:var(--acid);-webkit-text-stroke:1px var(--acid)}
+.hero-copy{max-width:610px;color:#b9b9ae;font-size:14px;line-height:1.75}
+.hero-copy strong{color:var(--paper);font-weight:800}
+.hero-side{border-left:1px solid var(--line-strong);padding:9px 0 4px 24px;margin-bottom:5px}
+.hero-side-label{font-size:10px;text-transform:uppercase;color:var(--muted);letter-spacing:2px;font-weight:800}
+.hero-side-big{font:900 clamp(45px,6.5vw,82px)/.95 var(--font-display);margin:7px 0 4px;color:var(--paper);letter-spacing:-.03em}
+.hero-side-big span{color:var(--red)}
+.hero-side p{font-size:12px;color:var(--muted);max-width:280px;margin:9px 0 17px}
+.button-row{display:flex;gap:9px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 15px;min-height:42px;border:1px solid var(--line-strong);background:transparent;color:var(--paper);font-size:10px;font-weight:900;letter-spacing:1.5px;text-transform:uppercase;transition:background .16s ease,color .16s ease,border .16s ease;white-space:nowrap}
+.btn:hover{border-color:var(--acid);color:var(--acid)}
+.btn-primary{background:var(--acid);border-color:var(--acid);color:var(--ink)}
+.btn-primary:hover{background:var(--paper);border-color:var(--paper);color:var(--ink)}
+.ticker{overflow:hidden;background:var(--acid);color:var(--ink);border-bottom:1px solid var(--ink);transform:rotate(-.25deg) scale(1.005);margin:0 0 30px}
+.ticker-track{display:flex;align-items:center;gap:21px;width:max-content;white-space:nowrap;padding:9px 0;font:900 13px/1 var(--font-display);letter-spacing:1.5px;text-transform:uppercase;animation:marquee 35s linear infinite}
+.ticker-track span:nth-child(even){font-size:17px;color:var(--red)}
+@keyframes marquee{to{transform:translateX(-50%)}}
+main{padding-bottom:75px}
+.section-head{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:19px}
+.section-kicker{color:var(--red);font-size:10px;letter-spacing:2px;text-transform:uppercase;font-weight:900}
+.section-title{font:900 clamp(32px,4.2vw,56px)/.95 var(--font-display);text-transform:uppercase;letter-spacing:-.025em;margin:8px 0 0}
+.section-title em{color:var(--acid);font-style:normal}
+.catalog-meta{font-size:11px;letter-spacing:1px;text-transform:uppercase;color:var(--muted);text-align:right}
+.catalog-meta strong{color:var(--paper);font-size:20px;font-family:var(--font-display);display:block}
+.archive-layout{display:grid;grid-template-columns:246px minmax(0,1fr);gap:24px;align-items:start}
+.filters{background:var(--ink-2);border:1px solid var(--line);padding:17px;position:sticky;top:92px}
+.filters-top{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);padding-bottom:13px;margin-bottom:14px}
+.filters-title{font:900 20px/1 var(--font-display);text-transform:uppercase;letter-spacing:.7px}
+.text-button{border:0;background:none;color:var(--acid);text-transform:uppercase;font-size:9px;font-weight:900;letter-spacing:1.4px;padding:5px 0}
+.text-button:hover{text-decoration:underline}
+.field{margin-bottom:17px}
+.field label,.field-label{display:block;font-size:9px;letter-spacing:1.6px;color:#c3c4b8;text-transform:uppercase;font-weight:900;margin-bottom:7px}
+.field input,.field select{width:100%;height:39px;background:#0d0e0c;color:var(--paper);border:1px solid var(--line-strong);border-radius:0;padding:0 10px;font-size:12px;min-width:0}
+.field input::placeholder{color:#77796f}
+.field input:focus,.field select:focus{border-color:var(--acid);outline:none}
+.year-fields{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.year-fields input{padding:0 8px}
+.field select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--acid) 50%),linear-gradient(135deg,var(--acid) 50%,transparent 50%);background-position:calc(100% - 13px) 16px,calc(100% - 9px) 16px;background-size:4px 4px;background-repeat:no-repeat;padding-right:25px}
+.filter-hint{font-size:10px;color:var(--muted);line-height:1.65;margin:5px 0 0}
+.toggle-row{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:11px 0;border-top:1px solid var(--line);font-size:11px;color:#dddcd1}
+.switch{position:relative;display:inline-flex;align-items:center;flex-shrink:0}
+.switch input{position:absolute;opacity:0;width:1px;height:1px}
+.switch span{height:20px;width:36px;background:#30332d;border:1px solid var(--line-strong);display:block;position:relative;transition:.2s}
+.switch span::after{content:"";position:absolute;width:12px;height:12px;left:3px;top:3px;background:#8a8d7f;transition:.2s}
+.switch input:checked+span{background:var(--acid);border-color:var(--acid)}
+.switch input:checked+span::after{left:19px;background:var(--ink)}
+.switch input:focus-visible+span{outline:2px solid var(--acid);outline-offset:3px}
+.filter-foot{border-top:1px solid var(--line);padding-top:13px;margin-top:13px;display:flex;justify-content:space-between;align-items:center;font-size:10px;color:var(--muted)}
+.filter-foot strong{color:var(--acid);font-size:13px}
+.results{min-width:0}
+.toolbar{display:flex;gap:11px;align-items:center;justify-content:space-between;flex-wrap:wrap;border:1px solid var(--line);background:rgba(23,25,22,.86);padding:11px 12px;margin-bottom:13px}
+.searchbox{display:flex;align-items:center;gap:9px;flex:1;min-width:180px}
+.search-icon{color:var(--acid);font-size:20px;line-height:1}
+.searchbox input{width:100%;background:transparent;color:var(--paper);border:0;outline:none!important;font-size:12px;min-width:0}
+.searchbox input::placeholder{color:#8e9186}
+.toolbar-right{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.toolbar-select{background:var(--ink);color:var(--paper);border:1px solid var(--line-strong);height:35px;padding:0 25px 0 9px;max-width:205px;font-size:10px;letter-spacing:.25px}
+.view-switch{display:flex;border:1px solid var(--line-strong)}
+.view-switch button{height:33px;width:36px;border:0;background:transparent;color:var(--muted);font-size:15px}
+.view-switch button.active{background:var(--acid);color:var(--ink)}
+.result-summary{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:0 2px 15px;color:var(--muted);font-size:10px;letter-spacing:.5px}
+.result-summary strong{color:var(--paper)}
+.active-filters{display:flex;gap:6px;flex-wrap:wrap}
+.active-pill{border:1px solid var(--line);padding:4px 7px;color:var(--acid);font-size:9px;text-transform:uppercase;letter-spacing:1px}
+.album-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:13px}
+.album-card{min-width:0;background:var(--ink-2);border:1px solid var(--line);transition:transform .18s ease,border-color .18s ease,background .18s ease;position:relative;overflow:hidden}
+.album-card:hover{transform:translateY(-3px);border-color:rgba(213,255,63,.7);background:#1b1e18}
+.cover-frame{aspect-ratio:1/1;position:relative;overflow:hidden;background:#272a23;isolation:isolate}
+.cover-frame::after{content:"";position:absolute;inset:0;pointer-events:none;z-index:1;background:linear-gradient(180deg,rgba(0,0,0,.1),transparent 30%,rgba(0,0,0,.22));mix-blend-mode:multiply}
+.cover-img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .35s ease,filter .35s ease}
+.album-card:hover .cover-img{transform:scale(1.045);filter:contrast(1.06)}
+.cover-placeholder{display:none;position:absolute;inset:0;align-items:center;justify-content:center;flex-direction:column;background:repeating-linear-gradient(135deg,#24271f 0 10px,#1c1e19 10px 20px);color:var(--acid);text-align:center}
+.cover-placeholder b{font:900 clamp(36px,4vw,70px)/.8 var(--font-display);letter-spacing:-.06em;max-width:85%;overflow-wrap:anywhere}
+.cover-placeholder small{margin-top:13px;font-size:8px;letter-spacing:2px;color:#b7baaa;text-transform:uppercase}
+.cover-frame.is-fallback .cover-placeholder{display:flex}
+.cover-sticker{position:absolute;left:9px;top:9px;z-index:3;background:var(--acid);color:var(--ink);font:900 11px/1 var(--font-display);padding:7px 8px;letter-spacing:.7px}
+.fav-btn{position:absolute;z-index:3;right:8px;top:8px;height:32px;width:32px;border:1px solid rgba(255,255,255,.55);background:rgba(15,16,14,.78);color:#fff;display:grid;place-items:center;font-size:16px;transition:.15s}
+.fav-btn:hover,.fav-btn.is-saved{background:var(--red);border-color:var(--red);color:white}
+.card-content{padding:12px 12px 13px}
+.card-artist{font:900 clamp(16px,1.35vw,22px)/.95 var(--font-display);text-transform:uppercase;letter-spacing:.15px;overflow-wrap:anywhere;margin:0 0 6px}
+.card-album{color:#c4c5ba;font-size:11px;line-height:1.4;min-height:31px;margin:0 0 9px;overflow-wrap:anywhere}
+.card-meta{display:flex;align-items:center;gap:7px;color:var(--muted);font-size:9px;text-transform:uppercase;letter-spacing:1.1px;margin-bottom:9px}
+.card-meta .year{color:var(--acid);font-weight:900}
+.card-meta .dot{color:var(--red)}
+.tags{display:flex;gap:5px;flex-wrap:wrap;min-height:23px;margin-bottom:11px;align-items:flex-start}
+.tag{display:inline-flex;align-items:center;border:1px solid rgba(233,229,217,.18);background:rgba(233,229,217,.025);padding:4px 5px;color:#aeb0a4;font-size:8px;letter-spacing:.4px;text-transform:uppercase;max-width:100%;overflow-wrap:anywhere}
+button.tag{cursor:pointer}
+button.tag:hover{border-color:var(--acid);color:var(--acid)}
+.tag.more{color:var(--acid)}
+.card-actions{display:flex;gap:7px;border-top:1px solid var(--line);padding-top:10px}
+.card-actions a,.card-actions button{display:inline-flex;align-items:center;justify-content:center;gap:5px;flex:1;min-width:0;min-height:32px;padding:7px 4px;border:1px solid var(--line-strong);background:transparent;color:#c5c6bb;text-transform:uppercase;font-size:8px;font-weight:900;letter-spacing:.8px;white-space:nowrap}
+.card-actions a:hover,.card-actions button:hover{background:var(--acid);border-color:var(--acid);color:var(--ink)}
+.card-actions .listen{border-color:rgba(213,255,63,.55);color:var(--acid)}
+.album-grid.list-view{grid-template-columns:1fr;gap:8px}
+.list-view .album-card{display:grid;grid-template-columns:100px minmax(0,1fr);align-items:stretch}
+.list-view .cover-frame{grid-row:1;grid-column:1;aspect-ratio:1/1;height:100px}
+.list-view .cover-sticker{left:5px;top:5px;font-size:9px;padding:4px 5px}
+.list-view .fav-btn{top:auto;bottom:5px;right:5px;width:25px;height:25px}
+.list-view .card-content{display:grid;grid-template-columns:minmax(100px,1fr) minmax(100px,1.1fr) minmax(120px,1.2fr) minmax(135px,.9fr);gap:12px;align-items:center;padding:11px 13px}
+.list-view .card-artist{font-size:20px;margin:0}
+.list-view .card-album{margin:0;min-height:0}
+.list-view .card-meta{margin:0;display:block;line-height:1.8}
+.list-view .tags{margin:0;align-items:center}
+.list-view .card-actions{padding:0;border:0;margin:0}
+.load-wrap{padding:22px 0 4px;display:flex;flex-direction:column;align-items:center;gap:9px}
+.load-wrap .btn{min-width:180px}
+.load-note{color:var(--muted);font-size:10px}
+.empty-state,.loading-state,.error-state{border:1px dashed var(--line-strong);padding:50px 20px;text-align:center;background:rgba(23,25,22,.5)}
+.state-symbol{font:900 57px/1 var(--font-display);color:var(--acid);margin-bottom:11px}
+.empty-state h3,.loading-state h3,.error-state h3{font:900 25px/1 var(--font-display);text-transform:uppercase;margin:0 0 9px}
+.empty-state p,.loading-state p,.error-state p{font-size:12px;color:var(--muted);max-width:490px;margin:0 auto 17px;line-height:1.7}
+.loading-state .state-symbol{animation:headbang 1.2s ease-in-out infinite alternate;display:inline-block}
+@keyframes headbang{to{transform:rotate(13deg) translateY(3px)}}
+.bottom-callout{margin-top:64px;display:grid;grid-template-columns:1fr auto;align-items:center;gap:20px;padding:24px 27px;background:var(--red);color:#fff;position:relative;overflow:hidden}
+.bottom-callout::after{content:"LOUD";position:absolute;right:120px;top:-33px;font:900 115px/1 var(--font-display);opacity:.1;letter-spacing:-4px;pointer-events:none}
+.callout-label{text-transform:uppercase;letter-spacing:2px;font-weight:900;font-size:9px;opacity:.8}
+.bottom-callout h2{font:900 clamp(27px,4vw,46px)/.93 var(--font-display);text-transform:uppercase;margin:7px 0 0;letter-spacing:-.03em}
+.bottom-callout .btn{border-color:rgba(255,255,255,.6);color:#fff;position:relative;z-index:1}
+.bottom-callout .btn:hover{background:#fff;color:var(--red);border-color:#fff}
+.footer{border-top:1px solid var(--line);padding:24px 0 32px}
+.footer-inner{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
+.footer-brand{font:900 19px/1 var(--font-display);letter-spacing:1px}
+.footer-brand span{color:var(--acid)}
+.footer p{color:var(--muted);font-size:10px;line-height:1.7;margin:5px 0 0}
+.footer-links{display:flex;gap:15px;flex-wrap:wrap;font-size:10px;text-transform:uppercase;letter-spacing:1px;color:#c6c7bd}
+.footer-links a:hover{color:var(--acid)}
+.modal-backdrop{position:fixed;inset:0;z-index:60;background:rgba(5,6,5,.84);backdrop-filter:blur(8px);display:none;align-items:center;justify-content:center;padding:20px}
+.modal-backdrop.is-open{display:flex}
+.modal{width:min(800px,100%);max-height:min(90vh,850px);overflow:auto;background:var(--ink-2);border:1px solid var(--line-strong);box-shadow:0 35px 100px rgba(0,0,0,.65);position:relative;animation:modalIn .18s ease-out}
+@keyframes modalIn{from{opacity:0;transform:translateY(12px) scale(.99)}to{opacity:1;transform:translateY(0) scale(1)}}
+.modal-close{position:absolute;top:11px;right:11px;z-index:5;height:38px;width:38px;border:1px solid rgba(255,255,255,.45);background:rgba(16,17,15,.85);color:white;font-size:24px}
+.modal-close:hover{background:var(--acid);color:var(--ink);border-color:var(--acid)}
+.modal-grid{display:grid;grid-template-columns:minmax(220px,.8fr) minmax(0,1fr);gap:0}
+.modal-art{min-height:320px;aspect-ratio:1/1;position:relative;background:#272a23;align-self:start}
+.modal-art img{width:100%;height:100%;object-fit:cover;display:block}
+.modal-art .cover-placeholder{display:flex}
+.modal-art.has-image .cover-placeholder{display:none}
+.modal-info{padding:34px 30px 28px}
+.modal-label{font-size:10px;color:var(--acid);font-weight:900;text-transform:uppercase;letter-spacing:2px}
+.modal-info h2{font:900 clamp(35px,5vw,55px)/.88 var(--font-display);letter-spacing:-.02em;text-transform:uppercase;overflow-wrap:anywhere;margin:12px 0 8px}
+.modal-info h3{font-size:15px;line-height:1.4;font-weight:500;color:#c8c9bd;margin:0 0 13px;overflow-wrap:anywhere}
+.modal-year{color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:1.6px;margin-bottom:17px}
+.modal-section-label{font-size:9px;color:var(--muted);font-weight:900;text-transform:uppercase;letter-spacing:1.8px;margin:19px 0 8px}
+.modal-tags{display:flex;flex-wrap:wrap;gap:6px}
+.modal-links{display:flex;flex-wrap:wrap;gap:8px}
+.modal-links a{border:1px solid var(--line-strong);padding:10px 12px;font-size:10px;text-transform:uppercase;font-weight:900;letter-spacing:1px;color:var(--paper)}
+.modal-links a:hover{background:var(--acid);border-color:var(--acid);color:var(--ink)}
+.modal-actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:23px}
+.modal-actions .btn{flex:1}
+.toast{position:fixed;z-index:80;bottom:20px;left:50%;transform:translate(-50%,20px);opacity:0;pointer-events:none;background:var(--acid);color:var(--ink);padding:11px 15px;font-size:10px;font-weight:900;letter-spacing:1px;text-transform:uppercase;transition:.2s}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.mobile-filter-btn{display:none}
+@media (max-width:1180px){.album-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.hero-grid{gap:25px}.list-view .card-content{grid-template-columns:minmax(90px,1fr) minmax(90px,1fr) minmax(90px,1fr)}.list-view .tags{display:none}}
+@media (max-width:900px){.archive-layout{grid-template-columns:1fr}.filters{position:static;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 15px}.filters-top{grid-column:1/-1}.filter-foot{grid-column:1/-1}.field{margin-bottom:12px}.hero-grid{grid-template-columns:1fr}.hero-side{border-left:0;border-top:1px solid var(--line-strong);padding:15px 0 0;display:grid;grid-template-columns:1fr auto;align-items:center;gap:4px 20px}.hero-side-label{grid-column:1/-1}.hero-side-big{margin:3px 0}.hero-side p{margin:0}.hero-side .button-row{grid-column:2;grid-row:2}.nav{gap:12px}.nav a:not(.nav-cta){display:none}.album-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media (max-width:680px){.wrap{width:min(100% - 28px,1440px)}.topbar{height:64px}.brand-name{font-size:22px}.brand-mark{width:37px;height:37px}.nav-cta{font-size:9px;padding:9px 10px}.hero{padding:36px 0 29px}.hero h1{font-size:clamp(58px,15.2vw,100px);margin-top:24px}.hero-copy{font-size:12px}.hero-side{grid-template-columns:1fr;gap:6px}.hero-side .button-row{grid-column:1;grid-row:auto;margin-top:10px}.section-head{align-items:flex-start}.catalog-meta{font-size:9px}.catalog-meta strong{font-size:18px}.filters{padding:13px;grid-template-columns:1fr 1fr}.field input,.field select{font-size:11px}.toolbar{align-items:stretch}.searchbox{flex-basis:100%;min-height:32px}.toolbar-right{justify-content:space-between;width:100%}.toolbar-select{flex:1;max-width:none}.album-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.card-content{padding:10px}.card-artist{font-size:18px}.card-album{font-size:10px;min-height:29px}.tag{font-size:7px}.card-actions a,.card-actions button{font-size:7px;letter-spacing:.4px}.list-view .album-card{grid-template-columns:78px minmax(0,1fr)}.list-view .cover-frame{height:78px}.list-view .card-content{grid-template-columns:1fr;gap:5px;padding:8px}.list-view .card-artist{font-size:17px}.list-view .card-meta{font-size:8px}.list-view .tags{display:flex;min-height:0}.list-view .card-actions{display:flex;margin-top:4px}.result-summary{font-size:9px}.bottom-callout{grid-template-columns:1fr;padding:20px}.bottom-callout .btn{justify-self:start}.bottom-callout::after{right:-2px}.modal-grid{grid-template-columns:1fr}.modal-art{aspect-ratio:1/1;min-height:0;max-height:42vh}.modal-info{padding:23px 20px}.modal-info h2{font-size:43px}.footer-inner{align-items:flex-start}.ticker-track{animation-duration:28s}}
+@media (max-width:390px){.album-grid{gap:7px}.card-content{padding:8px}.card-artist{font-size:16px}.card-actions{gap:4px}.card-actions a,.card-actions button{padding-inline:2px}.brand-sub{font-size:8px;letter-spacing:1.3px}.filters{grid-template-columns:1fr}.filters-top,.filter-foot{grid-column:1}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="#top" aria-label="Metaller, volver al inicio">
+      <span class="brand-mark">M//</span>
+      <span><span class="brand-name">METALLER</span><span class="brand-sub">The underground record index</span></span>
+    </a>
+    <nav class="nav" aria-label="Navegación principal">
+      <a href="#archive">Archivo</a><a href="#about">Manifiesto</a><a class="nav-cta" href="#archive">Empieza a excavar ↘</a>
+    </nav>
+  </div>
+</header>
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="eyebrow">No algorithms. Just riffs.</div>
+      <h1>Find your next<br><span>obsession.</span></h1>
+      <p class="hero-copy">Un archivo vivo de discos para perderse bajo tierra. <strong>Death, black, thrash, doom, grind</strong> y todas las mutaciones oscuras que merecen sonar más alto. Busca por banda, filtra por año o deja que el caos decida.</p>
+    </div>
+    <aside class="hero-side">
+      <div class="hero-side-label">La colección / edición independiente</div>
+      <div class="hero-side-big"><span id="hero-count">185</span> <span>LPs</span></div>
+      <p>Un punto de partida para escuchar algo que todavía no conocías.</p>
+      <div class="button-row"><button class="btn btn-primary" id="surprise-btn">✳ Sorpréndeme</button><a class="btn" href="#archive">Abrir archivo ↓</a></div>
+    </aside>
+  </div>
+</section>
+<div class="ticker" aria-hidden="true"><div class="ticker-track"><span>Dig deeper</span><span>✳</span><span>Support the underground</span><span>✳</span><span>More riffs less hype</span><span>✳</span><span>Death / Black / Doom / Thrash / Grind</span><span>✳</span><span>Dig deeper</span><span>✳</span><span>Support the underground</span><span>✳</span><span>More riffs less hype</span><span>✳</span><span>Death / Black / Doom / Thrash / Grind</span><span>✳</span></div></div>
+<main class="wrap" id="archive">
+  <div class="section-head">
+    <div><div class="section-kicker">Vol. 001 / The record library</div><h2 class="section-title">The <em>archive</em></h2></div>
+    <div class="catalog-meta"><strong id="genre-count">—</strong>subgéneros y etiquetas</div>
+  </div>
+  <div class="archive-layout">
+    <aside class="filters" aria-label="Filtros del archivo">
+      <div class="filters-top"><div class="filters-title">Tune the noise</div><button id="reset-filters" class="text-button">Reset ↺</button></div>
+      <div class="field"><label for="genre-filter">Subgénero / etiqueta</label><select id="genre-filter"><option value="all">Todos los subgéneros</option></select></div>
+      <div class="field"><label for="platform-filter">Escuchar en</label><select id="platform-filter"><option value="all">Cualquier plataforma</option></select></div>
+      <div class="field"><span class="field-label">Año de publicación</span><div class="year-fields"><input id="year-from" type="number" min="1900" max="2100" placeholder="Desde" aria-label="Año desde"><input id="year-to" type="number" min="1900" max="2100" placeholder="Hasta" aria-label="Año hasta"></div><p class="filter-hint" id="year-hint">Explora desde los clásicos hasta lo recién publicado.</p></div>
+      <div class="field"><label for="sort-select">Ordenar por</label><select id="sort-select"><option value="artist-asc">Banda · A → Z</option><option value="artist-desc">Banda · Z → A</option><option value="album-asc">Disco · A → Z</option><option value="album-desc">Disco · Z → A</option><option value="year-newest">Año · más reciente</option><option value="year-oldest">Año · más antiguo</option><option value="genres-most">Más etiquetas</option><option value="links-most">Más opciones de escucha</option><option value="random">Aleatorio / caos</option></select></div>
+      <div class="toggle-row"><span>Mostrar solo mi crate <span id="crate-count">(0)</span></span><label class="switch" aria-label="Mostrar solo discos guardados"><input id="crate-only" type="checkbox"><span></span></label></div>
+      <div class="filter-foot"><span>Coincidencias</span><strong id="filter-count">—</strong></div>
+    </aside>
+    <section class="results" aria-label="Resultados del archivo">
+      <div class="toolbar">
+        <label class="searchbox"><span class="search-icon" aria-hidden="true">⌕</span><input id="search-input" type="search" placeholder="Busca banda, disco, año o etiqueta…" autocomplete="off" aria-label="Buscar en el archivo"></label>
+        <div class="toolbar-right"><button class="btn" id="shuffle-btn" title="Barajar resultados">⤨ Barajar</button><div class="view-switch" aria-label="Tipo de vista"><button id="grid-view" class="active" aria-label="Vista de portadas" title="Vista de portadas">▦</button><button id="list-view" aria-label="Vista de lista" title="Vista de lista">☷</button></div></div>
+      </div>
+      <div class="result-summary"><span>Mostrando <strong id="showing-count">0</strong> de <strong id="total-count">0</strong> discos</span><div class="active-filters" id="active-filters"></div></div>
+      <div id="album-container"><div class="loading-state"><div class="state-symbol">M//</div><h3>Preparando el amplificador…</h3><p>Estamos cargando los discos del archivo.</p></div></div>
+      <div class="load-wrap" id="load-wrap" hidden><button class="btn btn-primary" id="load-more">Cargar más discos ↓</button><div class="load-note" id="load-note"></div></div>
+    </section>
+  </div>
+  <section class="bottom-callout" id="about">
+    <div><div class="callout-label">A small manifesto for loud music</div><h2>Listen curious.<br>Dig without permission.</h2></div>
+    <button class="btn" id="manifesto-random">Déjate llevar ↗</button>
+  </section>
+</main>
+<footer class="footer"><div class="wrap footer-inner"><div><div class="footer-brand">METALLER <span>M//</span></div><p>Hecho para descubrir música, no para perseguir tendencias.<br>Portadas y enlaces pertenecen a sus respectivas plataformas y artistas.</p></div><div class="footer-links"><a href="#top">Volver arriba ↑</a><a href="#archive">Explorar discos</a><a href="https://pephorror666.github.io/" target="_blank" rel="noopener noreferrer">Pep Horror ↗</a></div></div></footer>
+<div class="modal-backdrop" id="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-artist">
+  <div class="modal" id="album-modal"><button class="modal-close" id="modal-close" aria-label="Cerrar ficha">×</button><div id="modal-content"></div></div>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script>
+(() => {
+  'use strict';
+  const DATA_URL = './metaller_backup.json';
+  const PAGE_SIZE = 36;
+  const $ = (selector) => document.querySelector(selector);
+  const els = {
+    heroCount: $('#hero-count'), genreCount: $('#genre-count'), genre: $('#genre-filter'), platform: $('#platform-filter'),
+    yearFrom: $('#year-from'), yearTo: $('#year-to'), yearHint: $('#year-hint'), sort: $('#sort-select'), crateOnly: $('#crate-only'), crateCount: $('#crate-count'),
+    filterCount: $('#filter-count'), search: $('#search-input'), showing: $('#showing-count'), total: $('#total-count'), activeFilters: $('#active-filters'),
+    container: $('#album-container'), loadWrap: $('#load-wrap'), loadMore: $('#load-more'), loadNote: $('#load-note'), reset: $('#reset-filters'),
+    shuffle: $('#shuffle-btn'), surprise: $('#surprise-btn'), gridView: $('#grid-view'), listView: $('#list-view'), modalBackdrop: $('#modal-backdrop'),
+    modalContent: $('#modal-content'), modalClose: $('#modal-close'), toast: $('#toast'), manifestoRandom: $('#manifesto-random')
+  };
+  const state = { albums: [], filtered: [], visibleCount: PAGE_SIZE, view: 'grid', randomRanks: new Map(), favorites: new Set(), activeAlbum: null };
+  let toastTimer = null;
+
+  function safeText(value) { return String(value ?? ''); }
+  function escapeHtml(value) { return safeText(value).replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch])); }
+  function norm(value) { return safeText(value).toLocaleLowerCase('es').normalize('NFD').replace(/[\u0300-\u036f]/g, '').trim(); }
+  function validUrl(value) { try { const u = new URL(value); return ['http:','https:'].includes(u.protocol) ? u.href : ''; } catch { return ''; } }
+  function keyFor(album) { return [norm(album.artist), norm(album.album), safeText(album.year)].join('::'); }
+  function makeTagLabel(tag) {
+    const clean = safeText(tag).trim().replace(/^#+/, '').replace(/\s+/g, ' ');
+    const special = {'nwobhm':'NWOBHM','nwothm':'NWOTHM','usbm':'USBM','uk':'UK','prog':'Prog','melodeath':'Melodeath','postmetal':'Post-metal','brutaldeath':'Brutal death','deathdoom':'Death doom'};
+    if (special[norm(clean)]) return special[norm(clean)];
+    return clean.split(' ').map(part => part ? part.charAt(0).toLocaleUpperCase('es') + part.slice(1) : '').join(' ');
+  }
+  function normalizeTags(tags) {
+    const parts = [];
+    (Array.isArray(tags) ? tags : []).forEach(raw => {
+      const value = safeText(raw).trim();
+      if (!value) return;
+      if (value.includes('#')) value.split('#').map(t => t.trim()).filter(Boolean).forEach(t => parts.push(t));
+      else parts.push(value.replace(/^#+/, '').trim());
+    });
+    const unique = new Map();
+    parts.forEach(tag => { const clean = tag.replace(/\s+/g,' ').trim(); if (clean && !unique.has(norm(clean))) unique.set(norm(clean), makeTagLabel(clean)); });
+    return [...unique.entries()].map(([key,label]) => ({key,label}));
+  }
+  function normalizeAlbum(item, index) {
+    const links = Object.entries(item.links && typeof item.links === 'object' ? item.links : {})
+      .map(([service,url]) => ({ service: safeText(service).trim(), url: validUrl(url) }))
+      .filter(link => link.service && link.url)
+      .sort((a,b) => a.service.localeCompare(b.service));
+    let cover = safeText(item.cover_url).trim();
+    // One source record contains a streaming URL accidentally placed in the cover field.
+    if (cover.includes('|')) cover = cover.split('|').pop().trim();
+    cover = validUrl(cover);
+    if (cover && !/\.(jpe?g|png|webp|gif)(\?.*)?$/i.test(new URL(cover).pathname) && /open\.spotify\.com|tidal\.com\/album/i.test(cover)) cover = '';
+    return {
+      artist: safeText(item.artist).trim() || 'Artista desconocido',
+      album: safeText(item.album).trim() || 'Disco sin título',
+      year: /^\d{4}$/.test(safeText(item.year).trim()) ? Number(item.year) : null,
+      tags: normalizeTags(item.tags), cover, links, sourceIndex: index
+    };
+  }
+  function loadFavorites() {
+    try { state.favorites = new Set(JSON.parse(localStorage.getItem('metaller-crate-v1') || '[]')); }
+    catch { state.favorites = new Set(); }
+    updateCrateCount();
+  }
+  function saveFavorites() {
+    try { localStorage.setItem('metaller-crate-v1', JSON.stringify([...state.favorites])); }
+    catch { showToast('El navegador no permite guardar el crate'); }
+    updateCrateCount();
+  }
+  function updateCrateCount() {
+    els.crateCount.textContent = `(${state.favorites.size})`;
+    if (els.crateOnly.checked) els.crateCount.parentElement.style.color = 'var(--acid)';
+    else els.crateCount.parentElement.style.color = '';
+  }
+  function shuffleRanks() {
+    const list = [...state.albums];
+    for (let i = list.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [list[i], list[j]] = [list[j], list[i]]; }
+    state.randomRanks = new Map(list.map((album, index) => [keyFor(album), index]));
+  }
+  function buildFilterOptions() {
+    const counts = new Map();
+    const platforms = new Map();
+    let minYear = Infinity, maxYear = -Infinity;
+    state.albums.forEach(album => {
+      album.tags.forEach(tag => counts.set(tag.key, { label: tag.label, count: (counts.get(tag.key)?.count || 0) + 1 }));
+      album.links.forEach(link => platforms.set(link.service, (platforms.get(link.service) || 0) + 1));
+      if (album.year) { minYear = Math.min(minYear, album.year); maxYear = Math.max(maxYear, album.year); }
+    });
+    const genreEntries = [...counts.entries()].sort((a,b) => b[1].count - a[1].count || a[1].label.localeCompare(b[1].label));
+    els.genre.innerHTML = '<option value="all">Todos los subgéneros</option>' + genreEntries.map(([key,item]) => `<option value="${escapeHtml(key)}">${escapeHtml(item.label)} · ${item.count}</option>`).join('');
+    els.platform.innerHTML = '<option value="all">Cualquier plataforma</option>' + [...platforms.entries()].sort((a,b) => a[0].localeCompare(b[0])).map(([name,count]) => `<option value="${escapeHtml(norm(name))}">${escapeHtml(name)} · ${count}</option>`).join('');
+    els.genreCount.textContent = counts.size;
+    els.heroCount.textContent = state.albums.length;
+    els.yearFrom.min = els.yearTo.min = Number.isFinite(minYear) ? minYear : 1900;
+    els.yearFrom.max = els.yearTo.max = Number.isFinite(maxYear) ? maxYear : 2100;
+    els.yearHint.textContent = Number.isFinite(minYear) ? `La colección va de ${minYear} a ${maxYear}.` : 'Sin años de publicación disponibles.';
+  }
+  function sortAlbums(list) {
+    const byText = (a,b,field) => norm(a[field]).localeCompare(norm(b[field]), 'es', {numeric:true, sensitivity:'base'});
+    switch (els.sort.value) {
+      case 'artist-desc': return list.sort((a,b) => byText(b,a,'artist') || byText(a,b,'album'));
+      case 'album-asc': return list.sort((a,b) => byText(a,b,'album') || byText(a,b,'artist'));
+      case 'album-desc': return list.sort((a,b) => byText(b,a,'album') || byText(a,b,'artist'));
+      case 'year-newest': return list.sort((a,b) => (b.year || 0) - (a.year || 0) || byText(a,b,'artist'));
+      case 'year-oldest': return list.sort((a,b) => (a.year || 9999) - (b.year || 9999) || byText(a,b,'artist'));
+      case 'genres-most': return list.sort((a,b) => b.tags.length - a.tags.length || byText(a,b,'artist'));
+      case 'links-most': return list.sort((a,b) => b.links.length - a.links.length || byText(a,b,'artist'));
+      case 'random': return list.sort((a,b) => (state.randomRanks.get(keyFor(a)) ?? 99999) - (state.randomRanks.get(keyFor(b)) ?? 99999));
+      default: return list.sort((a,b) => byText(a,b,'artist') || byText(a,b,'album'));
+    }
+  }
+  function getFilteredAlbums() {
+    const query = norm(els.search.value);
+    const genre = els.genre.value;
+    const platform = els.platform.value;
+    const yearFrom = els.yearFrom.value.trim() ? Number(els.yearFrom.value) : null;
+    const yearTo = els.yearTo.value.trim() ? Number(els.yearTo.value) : null;
+    let result = state.albums.filter(album => {
+      const searchable = norm([album.artist, album.album, album.year, ...album.tags.map(t => t.label), ...album.links.map(l => l.service)].join(' '));
+      if (query && !searchable.includes(query)) return false;
+      if (genre !== 'all' && !album.tags.some(tag => tag.key === genre)) return false;
+      if (platform !== 'all' && !album.links.some(link => norm(link.service) === platform)) return false;
+      if (yearFrom !== null && (!album.year || album.year < yearFrom)) return false;
+      if (yearTo !== null && (!album.year || album.year > yearTo)) return false;
+      if (els.crateOnly.checked && !state.favorites.has(keyFor(album))) return false;
+      return true;
+    });
+    return sortAlbums(result);
+  }
+  function renderActiveFilters() {
+    const pills = [];
+    if (els.search.value.trim()) pills.push(`Busca: ${els.search.value.trim()}`);
+    if (els.genre.value !== 'all') pills.push(els.genre.options[els.genre.selectedIndex]?.textContent.split(' · ')[0] || 'Subgénero');
+    if (els.platform.value !== 'all') pills.push(els.platform.options[els.platform.selectedIndex]?.textContent.split(' · ')[0] || 'Plataforma');
+    if (els.yearFrom.value) pills.push(`Desde ${els.yearFrom.value}`);
+    if (els.yearTo.value) pills.push(`Hasta ${els.yearTo.value}`);
+    if (els.crateOnly.checked) pills.push('Mi crate');
+    els.activeFilters.innerHTML = pills.slice(0,3).map(p => `<span class="active-pill">${escapeHtml(p)}</span>`).join('');
+  }
+  function artworkMarkup(album, extraClass='') {
+    const initials = safeText(album.artist).trim().split(/\s+/).slice(0,2).map(s => s[0] || '').join('').toUpperCase() || 'M//';
+    const image = album.cover ? `<img class="cover-img ${extraClass}" src="${escapeHtml(album.cover)}" alt="Portada de ${escapeHtml(album.artist)} — ${escapeHtml(album.album)}" loading="lazy" decoding="async">` : '';
+    return `${image}<div class="cover-placeholder"><b>${escapeHtml(initials)}</b><small>No cover / still loud</small></div>`;
+  }
+  function cardMarkup(album) {
+    const key = keyFor(album);
+    const saved = state.favorites.has(key);
+    const primary = album.links[0];
+    const shownTags = album.tags.slice(0,3);
+    return `<article class="album-card" data-key="${escapeHtml(key)}">
+      <div class="cover-frame${album.cover ? '' : ' is-fallback'}">${artworkMarkup(album)}
+        <span class="cover-sticker">${album.year || 'N/D'}</span>
+        <button class="fav-btn${saved ? ' is-saved' : ''}" data-action="favorite" data-key="${escapeHtml(key)}" aria-label="${saved ? 'Quitar de mi crate' : 'Guardar en mi crate'}" aria-pressed="${saved}">${saved ? '♥' : '♡'}</button>
+      </div>
+      <div class="card-content"><h3 class="card-artist">${escapeHtml(album.artist)}</h3><p class="card-album">${escapeHtml(album.album)}</p>
+        <div class="card-meta"><span class="year">${album.year || 'Año desconocido'}</span><span class="dot">✳</span><span>${album.links.length} ${album.links.length === 1 ? 'enlace' : 'enlaces'}</span></div>
+        <div class="tags">${shownTags.map(tag => `<button class="tag" data-action="genre" data-genre="${escapeHtml(tag.key)}" title="Filtrar por ${escapeHtml(tag.label)}">${escapeHtml(tag.label)}</button>`).join('')}${album.tags.length > 3 ? `<span class="tag more">+${album.tags.length-3}</span>` : ''}</div>
+        <div class="card-actions"><button data-action="details" data-key="${escapeHtml(key)}">Ficha ↗</button>${primary ? `<a class="listen" href="${escapeHtml(primary.url)}" target="_blank" rel="noopener noreferrer" aria-label="Abrir ${escapeHtml(primary.service)} para ${escapeHtml(album.artist)}">Escuchar ↗</a>` : '<button data-action="details" data-key="'+escapeHtml(key)+'">Descubrir ↗</button>'}</div>
+      </div></article>`;
+  }
+  function bindImages(scope) {
+    scope.querySelectorAll('.cover-img').forEach(img => {
+      img.addEventListener('error', () => { const frame = img.closest('.cover-frame') || img.closest('.modal-art'); if (frame) { frame.classList.add('is-fallback'); frame.classList.remove('has-image'); } img.remove(); }, { once:true });
+      const frame = img.closest('.modal-art'); if (frame) frame.classList.add('has-image');
+    });
+  }
+  function render() {
+    state.filtered = getFilteredAlbums();
+    const total = state.filtered.length;
+    const visible = state.filtered.slice(0, state.visibleCount);
+    els.filterCount.textContent = total;
+    els.total.textContent = total;
+    els.showing.textContent = visible.length;
+    updateCrateCount();
+    renderActiveFilters();
+    if (!total) {
+      els.container.innerHTML = `<div class="empty-state"><div class="state-symbol">Ø</div><h3>No riffs found</h3><p>No hay discos que coincidan con esta combinación de filtros. Prueba otra búsqueda, cambia de subgénero o limpia los filtros.</p><button class="btn btn-primary" id="empty-reset">Limpiar filtros ↺</button></div>`;
+      $('#empty-reset').addEventListener('click', resetFilters);
+      els.loadWrap.hidden = true;
+      return;
+    }
+    els.container.innerHTML = `<div class="album-grid${state.view === 'list' ? ' list-view' : ''}">${visible.map(cardMarkup).join('')}</div>`;
+    bindImages(els.container);
+    els.container.querySelectorAll('[data-action]').forEach(button => button.addEventListener('click', event => {
+      const action = button.dataset.action;
+      if (action === 'favorite') { event.preventDefault(); event.stopPropagation(); toggleFavorite(button.dataset.key); }
+      if (action === 'details') { event.preventDefault(); openAlbum(button.dataset.key); }
+      if (action === 'genre') { event.preventDefault(); els.genre.value = button.dataset.genre; state.visibleCount = PAGE_SIZE; render(); document.querySelector('#archive').scrollIntoView({behavior:'smooth',block:'start'}); }
+    }));
+    els.loadWrap.hidden = total <= visible.length;
+    els.loadNote.textContent = total > visible.length ? `${total - visible.length} discos más en la excavación` : 'Has llegado al fondo del pozo.';
+    els.loadMore.textContent = `Cargar más discos ↓ (${Math.min(PAGE_SIZE,total-visible.length)})`;
+  }
+  function toggleFavorite(key) {
+    if (state.favorites.has(key)) { state.favorites.delete(key); showToast('Quitado del crate'); }
+    else { state.favorites.add(key); showToast('Guardado en tu crate ♥'); }
+    saveFavorites(); render();
+  }
+  function resetFilters() {
+    els.search.value = ''; els.genre.value = 'all'; els.platform.value = 'all'; els.yearFrom.value = ''; els.yearTo.value = ''; els.crateOnly.checked = false; els.sort.value = 'artist-asc'; state.visibleCount = PAGE_SIZE; updateCrateCount(); render();
+  }
+  function showToast(message) {
+    els.toast.textContent = message; els.toast.classList.add('show'); clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => els.toast.classList.remove('show'), 1900);
+  }
+  function closeModal() { els.modalBackdrop.classList.remove('is-open'); state.activeAlbum = null; document.body.style.overflow = ''; }
+  function openAlbum(key) {
+    const album = state.albums.find(item => keyFor(item) === key);
+    if (!album) return;
+    state.activeAlbum = key;
+    const saved = state.favorites.has(key);
+    const initials = safeText(album.artist).trim().split(/\s+/).slice(0,2).map(s => s[0] || '').join('').toUpperCase() || 'M//';
+    const tags = album.tags.length ? album.tags.map(tag => `<span class="tag">${escapeHtml(tag.label)}</span>`).join('') : '<span class="tag">Sin etiquetas</span>';
+    const links = album.links.length ? album.links.map(link => `<a href="${escapeHtml(link.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(link.service)} ↗</a>`).join('') : '<span class="filter-hint">No hay enlaces de escucha disponibles para este disco.</span>';
+    const art = album.cover ? `<img src="${escapeHtml(album.cover)}" alt="Portada de ${escapeHtml(album.artist)} — ${escapeHtml(album.album)}">` : '';
+    els.modalContent.innerHTML = `<div class="modal-grid"><div class="modal-art${album.cover ? '' : ''}">${art}<div class="cover-placeholder"><b>${escapeHtml(initials)}</b><small>No cover / still loud</small></div></div><div class="modal-info"><div class="modal-label">Archivo METALLER / ficha del disco</div><h2 id="modal-artist">${escapeHtml(album.artist)}</h2><h3>${escapeHtml(album.album)}</h3><div class="modal-year">${album.year || 'Año desconocido'} <span style="color:var(--red)">/</span> ${album.links.length} ${album.links.length === 1 ? 'plataforma' : 'plataformas'}</div><div class="modal-section-label">Géneros y etiquetas</div><div class="modal-tags">${tags}</div><div class="modal-section-label">Encuentra el disco</div><div class="modal-links">${links}</div><div class="modal-actions"><button class="btn ${saved ? '' : 'btn-primary'}" id="modal-favorite">${saved ? '♥ En tu crate' : '♡ Guardar en mi crate'}</button><button class="btn" id="modal-close-bottom">Cerrar ×</button></div></div></div>`;
+    bindImages(els.modalContent);
+    const modalArt = els.modalContent.querySelector('.modal-art');
+    const modalImg = modalArt.querySelector('img');
+    if (!modalImg) modalArt.classList.add('is-fallback');
+    $('#modal-favorite').addEventListener('click', () => { toggleFavorite(key); openAlbum(key); });
+    $('#modal-close-bottom').addEventListener('click', closeModal);
+    els.modalBackdrop.classList.add('is-open'); document.body.style.overflow = 'hidden';
+    els.modalClose.focus();
+  }
+  function surprise() {
+    const pool = state.filtered.length ? state.filtered : state.albums;
+    if (!pool.length) return;
+    const album = pool[Math.floor(Math.random() * pool.length)];
+    openAlbum(keyFor(album));
+  }
+  function onFilterChange() { state.visibleCount = PAGE_SIZE; render(); }
+
+  els.search.addEventListener('input', onFilterChange);
+  [els.genre,els.platform,els.yearFrom,els.yearTo,els.crateOnly].forEach(el => el.addEventListener('input', onFilterChange));
+  els.sort.addEventListener('change', () => { if (els.sort.value === 'random') shuffleRanks(); state.visibleCount = PAGE_SIZE; render(); });
+  els.reset.addEventListener('click', resetFilters);
+  els.shuffle.addEventListener('click', () => { shuffleRanks(); els.sort.value = 'random'; state.visibleCount = PAGE_SIZE; render(); showToast('El archivo está barajado'); });
+  els.surprise.addEventListener('click', surprise);
+  els.manifestoRandom.addEventListener('click', surprise);
+  els.loadMore.addEventListener('click', () => { state.visibleCount += PAGE_SIZE; render(); });
+  els.gridView.addEventListener('click', () => { state.view = 'grid'; els.gridView.classList.add('active'); els.listView.classList.remove('active'); render(); });
+  els.listView.addEventListener('click', () => { state.view = 'list'; els.listView.classList.add('active'); els.gridView.classList.remove('active'); render(); });
+  els.modalClose.addEventListener('click', closeModal);
+  els.modalBackdrop.addEventListener('click', e => { if (e.target === els.modalBackdrop) closeModal(); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && els.modalBackdrop.classList.contains('is-open')) closeModal(); });
+
+  async function init() {
+    loadFavorites();
+    try {
+      const response = await fetch(DATA_URL, { cache: 'no-cache' });
+      if (!response.ok) throw new Error(`HTTP ${response.status}`);
+      const payload = await response.json();
+      const sourceAlbums = Array.isArray(payload) ? payload : payload.albums;
+      if (!Array.isArray(sourceAlbums)) throw new Error('El JSON debe contener una lista "albums".');
+      state.albums = sourceAlbums.map(normalizeAlbum).filter(album => album.artist && album.album);
+      shuffleRanks(); buildFilterOptions(); render();
+    } catch (error) {
+      console.error('Metaller archive loading error:', error);
+      els.container.innerHTML = `<div class="error-state"><div class="state-symbol">!</div><h3>No se pudo cargar el archivo</h3><p>Comprueba que el archivo HTML y <strong>metaller_backup.json</strong> están en la misma carpeta y que la web se sirve mediante HTTP/HTTPS. Si abres el HTML con doble clic, el navegador puede bloquear la carga del JSON.</p><p style="color:#c8c9bd">Para probarlo en tu ordenador: <code>python3 -m http.server 8000</code> y visita <code>http://localhost:8000</code>.</p><button class="btn btn-primary" id="retry-load">Intentar de nuevo ↻</button></div>`;
+      $('#retry-load').addEventListener('click', () => init());
+      els.heroCount.textContent = '—'; els.genreCount.textContent = '—'; els.filterCount.textContent = '0'; els.showing.textContent = '0'; els.total.textContent = '0';
+    }
+  }
+  init();
+})();
+</script>
+</body>
+</html>
