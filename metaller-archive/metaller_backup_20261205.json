@@ -1,0 +1,3724 @@
+{
+    "albums": [
+        {
+            "id": 1796434579215,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "V\u00e9r",
+            "album": "A F\u00e9reg Pusztul\u00e1sa ",
+            "year": "2026",
+            "tags": [
+                "death"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a3824192704_2.jpg",
+            "links": {
+                "Bandcamp": "https://mesacounojo.bandcamp.com/album/a-f-reg-pusztul-sa"
+            },
+            "likes": [],
+            "timestamp": "2026-12-05T01:36:19.215930"
+        },
+        {
+            "id": 1796432693244,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "Sanctuarium",
+            "album": "Impetuous Behest For Detestable Expulsion ",
+            "year": "2026",
+            "tags": [
+                "death",
+                "doom"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a2530357470_2.jpg",
+            "links": {
+                "Bandcamp": "https://mesacounojo.bandcamp.com/album/impetuous-behest-for-detestable-expulsion"
+            },
+            "likes": [],
+            "timestamp": "2026-12-05T01:04:53.244945"
+        },
+        {
+            "id": 1796428377560,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "Necronautical",
+            "album": "The Second Death",
+            "year": "2026",
+            "tags": [
+                "black",
+                "symphonic",
+                "prog"
+            ],
+            "cover_url": "https://resources.tidal.com/images/ee50ea97/04e3/476a/b947/a406969cdfe8/640x640.jpg",
+            "links": {
+                "Tidal": "https://tidal.com/album/579794032/u",
+                "Bandcamp": "https://necronautical.bandcamp.com/album/the-second-death"
+            },
+            "likes": [],
+            "timestamp": "2026-12-04T23:51:29.616327"
+        },
+        {
+            "id": 1796377792375,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "King Buffalo",
+            "album": "Listen to Doomsayer",
+            "year": "2026",
+            "tags": [
+                "Stoner",
+                "psychedelic",
+                "sludge"
+            ],
+            "cover_url": "https://i.scdn.co/image/ab67616d0000b27377cfe14ec9545f72929c6eab",
+            "links": {
+                "Spotify": "https://open.spotify.com/album/0o6Ix3R15tORNkR0DBabc9?si=1YC-0qYDQVOdNCoO1DxeaA&utm_source=copy-link&sci=spotify%3Acard-config%3A1gt9Jib6zOVOV397ldOpBW"
+            },
+            "likes": [],
+            "timestamp": "2026-12-04T09:49:52.375429"
+        },
+        {
+            "id": 1796377530027,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "Witchg\u00f6at",
+            "album": "Serpent Hordes",
+            "year": "2026",
+            "tags": [
+                "black",
+                "death",
+                "thrash"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a1626472318_16.jpg",
+            "links": {
+                "Bandcamp": "https://witchgoat.bandcamp.com/album/serpent-hordes"
+            },
+            "likes": [],
+            "timestamp": "2026-12-04T09:44:35.828438"
+        },
+        {
+            "id": 1796212739871,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "Lamp of Murmuur",
+            "album": "Listen to Saturnian Bloodstorm",
+            "year": "2023",
+            "tags": [
+                "black"
+            ],
+            "cover_url": "https://i.scdn.co/image/ab67616d0000b27344ebca74c661898a828ff253",
+            "links": {
+                "Spotify": "https://open.spotify.com/album/3RiP62xwY0dV8TfB1vcKzh?si=4VLL9i4wTbqf11MRx1V9hw&utm_source=copy-link&sci=spotify%3Acard-config%3A2JRGqMBeQQhMawN9eKSkJd"
+            },
+            "likes": [],
+            "timestamp": "2026-12-02T11:58:59.871021"
+        },
+        {
+            "id": 1796021945981,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "Distant",
+            "album": "Into Despair",
+            "year": "2026",
+            "tags": [
+                "death",
+                "deathcore",
+                "slam",
+                "downtempo"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a3544981171_16.jpg",
+            "links": {
+                "Bandcamp": "https://distantofficial.bandcamp.com/album/into-despair-24-bit-hd-audio-2"
+            },
+            "likes": [],
+            "timestamp": "2026-11-30T06:57:03.652279"
+        },
+        {
+            "id": 1796021598507,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "PeelingFlesh",
+            "album": "PeelingFlesh",
+            "year": "2026",
+            "tags": [
+                "brutal",
+                "slam",
+                "gangster",
+                "rap"
+            ],
+            "cover_url": "https://resources.tidal.com/images/9ff5607a/c5a9/4e83/b81e/26a66a0d93ab/640x640.jpg",
+            "links": {
+                "Tidal": "https://tidal.com/album/553138156/u"
+            },
+            "likes": [],
+            "timestamp": "2026-11-30T06:53:18.507393"
+        },
+        {
+            "id": 1795896943028,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "Angoixa",
+            "album": "Vida i Mort",
+            "year": "2026",
+            "tags": [
+                "death"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a1928834628_16.jpg",
+            "links": {
+                "Bandcamp": "https://angoixadeathmetal.bandcamp.com/album/vida-i-mort",
+                "Spotify": "https://open.spotify.com/intl-es/album/4u1WaKqYrbJxXj069lvZcz?si=HZ9R6y3fTn-Qq11w0D3Tfg"
+            },
+            "likes": [],
+            "timestamp": "2026-11-27T12:49:51.367570"
+        },
+        {
+            "id": 1795598870830,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "Sarcator",
+            "album": "The Ones We Follow",
+            "year": "2026",
+            "tags": [
+                "thrash",
+                "death"
+            ],
+            "cover_url": "https://resources.tidal.com/images/8645ae19/ffd5/4d70/806d/62ef4fbbcf74/640x640.jpg",
+            "links": {
+                "Tidal": "https://tidal.com/album/533660443/u"
+            },
+            "likes": [],
+            "timestamp": "2026-11-25T09:27:50.830996"
+        },
+        {
+            "id": 1795177515155,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "KITA",
+            "album": "Ikuinen",
+            "year": "2026",
+            "tags": [
+                "death",
+                "doom",
+                "psychedelic",
+                "sludge"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a0936816869_10.jpg",
+            "links": {
+                "Bandcamp": "https://kitadoom666.bandcamp.com/album/ikuinen"
+            },
+            "likes": [],
+            "timestamp": "2026-11-20T12:25:15.155363"
+        },
+        {
+            "id": 1795175865269,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "Saccage",
+            "album": "Cronophage",
+            "year": "2026",
+            "tags": [
+                "blackened",
+                "death",
+                "grind",
+                "black"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a2043593321_16.jpg",
+            "links": {
+                "Bandcamp": "https://saccage.bandcamp.com/album/chronophage"
+            },
+            "likes": [],
+            "timestamp": "2026-11-20T11:56:27.343169"
+        },
+        {
+            "id": 1795164280736,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "Domkraft",
+            "album": "Night Songs",
+            "year": "2026",
+            "tags": [
+                "stoner",
+                "doom",
+                "sludge",
+                "psychedelic"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a1333117836_16.jpg",
+            "links": {
+                "Bandcamp": "https://domkraft.bandcamp.com/album/night-songs"
+            },
+            "likes": [],
+            "timestamp": "2026-11-20T08:43:39.053919"
+        },
+        {
+            "id": 1795083165108,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "Foetorem",
+            "album": "Incongruous Forms Of Evergrowing Rot",
+            "year": "2026",
+            "tags": [
+                "death",
+                "doom"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a0826383208_5.jpg",
+            "links": {
+                "Bandcamp": "https://foetorem.bandcamp.com/album/incongruous-forms-of-evergrowing-rot"
+            },
+            "likes": [],
+            "timestamp": "2026-11-19T10:12:45.108109"
+        },
+        {
+            "id": 1795077628878,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "Goetia",
+            "album": "Mortuary Cult",
+            "year": "2026",
+            "tags": [
+                "death",
+                "grind"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a1712431537_5.jpg",
+            "links": {
+                "Bandcamp": "https://goetiadeath.bandcamp.com/album/mortuary-cult"
+            },
+            "likes": [],
+            "timestamp": "2026-11-19T08:40:28.878400"
+        },
+        {
+            "id": 1795077037105,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "Ensanguinate",
+            "album": "Death Saturnalia (With Temples Below)",
+            "year": "2026",
+            "tags": [
+                "death",
+                "blackened"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a0223475330_5.jpg",
+            "links": {
+                "Bandcamp": "https://ensanguinate.bandcamp.com/album/death-saturnalia-with-temples-below-2"
+            },
+            "likes": [],
+            "timestamp": "2026-11-19T08:30:37.105790"
+        },
+        {
+            "id": 1795076365995,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "Cemetery Reign",
+            "album": "Confined To Time",
+            "year": "2026",
+            "tags": [
+                "death"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a1284755982_5.jpg",
+            "links": {
+                "Bandcamp": "https://cemeteryreign.bandcamp.com/album/confined-to-time"
+            },
+            "likes": [],
+            "timestamp": "2026-11-19T08:19:25.995370"
+        },
+        {
+            "id": 1794914762031,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "Kat",
+            "album": "Oddech Wymarlych Swiatow",
+            "year": "1988",
+            "tags": [
+                "thrash",
+                "speed",
+                "heavy"
+            ],
+            "cover_url": "https://resources.tidal.com/images/efa072b1/bae6/4fc2/ba86/2852086b83ac/640x640.jpg",
+            "links": {
+                "Tidal": "https://tidal.com/album/141567578/u"
+            },
+            "likes": [],
+            "timestamp": "2026-11-17T11:26:02.031790"
+        },
+        {
+            "id": 1794909207253,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "Sigh",
+            "album": "Goh-Ka",
+            "year": "2026",
+            "tags": [
+                "black",
+                "avant-garde",
+                "prog",
+                "folk"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a1350620600_5.jpg",
+            "links": {
+                "Bandcamp": "https://peaceville.bandcamp.com/album/goh-ka"
+            },
+            "likes": [],
+            "timestamp": "2026-11-17T09:53:27.253098"
+        },
+        {
+            "id": 1794902403598,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "BESOTTEN",
+            "album": "Eye of the Monolithicrypt",
+            "year": "2026",
+            "tags": [
+                "death",
+                "doom"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a3225986761_5.jpg",
+            "links": {
+                "Bandcamp": "https://besotten.bandcamp.com/album/eye-of-the-monolithicrypt"
+            },
+            "likes": [],
+            "timestamp": "2026-11-17T08:00:03.598784"
+        },
+        {
+            "id": 1794828079719,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "Fera",
+            "album": "Aristocr\u00e0cia Rural",
+            "year": "2026",
+            "tags": [
+                "black"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a3796588442_5.jpg",
+            "links": {
+                "Bandcamp": "https://crimsontideproductions.bandcamp.com/album/fera-aristocr-cia-rural"
+            },
+            "likes": [],
+            "timestamp": "2026-11-16T11:21:19.719322"
+        },
+        {
+            "id": 1794828024175,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "Penny Coffin",
+            "album": "Transitory Fragmentation",
+            "year": "2026",
+            "tags": [
+                "death",
+                "doom"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a3677834733_5.jpg",
+            "links": {
+                "Bandcamp": "https://pennycoffindeath.bandcamp.com/album/transitory-fragmentation"
+            },
+            "likes": [],
+            "timestamp": "2026-11-16T11:20:24.175788"
+        },
+        {
+            "id": 1793869630942,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "SLIFT",
+            "album": "FANTASIA",
+            "year": "2026",
+            "tags": [
+                "alternative",
+                "doom",
+                "krautrock",
+                "psychedelic"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a0879074866_5.jpg",
+            "links": {
+                "Bandcamp": "https://slift.bandcamp.com/album/fantasia"
+            },
+            "likes": [],
+            "timestamp": "2026-11-05T09:07:10.942688"
+        },
+        {
+            "id": 1793869587712,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "Vilt",
+            "album": "Divine Intervention",
+            "year": "2026",
+            "tags": [
+                "crossover",
+                "thrash",
+                "melodic",
+                "death"
+            ],
+            "cover_url": "https://resources.tidal.com/images/176f03b9/fe80/44f7/bd76/cea78764db71/640x640.jpg",
+            "links": {
+                "Tidal": "https://tidal.com/album/512320707/u"
+            },
+            "likes": [],
+            "timestamp": "2026-11-05T09:06:27.712528"
+        },
+        {
+            "id": 1793785971218,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "Leviathan",
+            "album": "The Tenth Sub Level of Suicide",
+            "year": "2018",
+            "tags": [
+                "black"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a1899524984_5.jpg",
+            "links": {
+                "Bandcamp": "https://moribundrecords.bandcamp.com/album/the-tenth-sub-level-of-suicide"
+            },
+            "likes": [],
+            "timestamp": "2026-11-04T09:52:51.218377"
+        },
+        {
+            "id": 1793002765566,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "WITCHING HOUR",
+            "album": "And Silent Grief Shadows the Passing Moon",
+            "year": "2026",
+            "tags": [
+                "black",
+                "thrash"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a1945412578_5.jpg",
+            "links": {
+                "Bandcamp": "https://witching-hour-germany.bandcamp.com/album/and-silent-grief-shadows-the-passing-moon"
+            },
+            "likes": [],
+            "timestamp": "2026-10-26T08:19:25.566184"
+        },
+        {
+            "id": 1793002270896,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "Earthbong",
+            "album": "Salutations to the Cultivators",
+            "year": "2026",
+            "tags": [
+                "stoner",
+                "doom",
+                "death",
+                "sludge"
+            ],
+            "cover_url": "https://i.scdn.co/image/ab67616d0000b27398361d8d2aa843526364c127",
+            "links": {
+                "Spotify": "https://open.spotify.com/album/1ysfv9jcRYgLWDpgsPeZkH?si=8DrjOQOSQ52PtIFWpENvzA&utm_source=copy-link"
+            },
+            "likes": [],
+            "timestamp": "2026-10-26T08:10:59.285980"
+        },
+        {
+            "id": 1792395131767,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "Coma Control",
+            "album": "Shed the Sleep",
+            "year": "2026",
+            "tags": [
+                "prog"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a0477288715_5.jpg",
+            "links": {
+                "Bandcamp": "https://comacontrol.bandcamp.com/album/shed-the-sleep"
+            },
+            "likes": [],
+            "timestamp": "2026-10-19T07:32:11.767977"
+        },
+        {
+            "id": 1791542359643,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "Lust Ritual",
+            "album": "Devil's Chains",
+            "year": "2026",
+            "tags": [
+                "Doom",
+                "heavy",
+                "epic",
+                "nwothm"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a3842936052_5.jpg",
+            "links": {
+                "Bandcamp": "https://lustritual.bandcamp.com/album/devils-chains"
+            },
+            "likes": [],
+            "timestamp": "2026-10-09T10:39:19.643659"
+        },
+        {
+            "id": 1791285816133,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "Dawn Ray'd",
+            "album": "The Unlawful Assembly",
+            "year": "2017",
+            "tags": [
+                "black"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a2560938428_5.jpg",
+            "links": {
+                "Bandcamp": "https://dawnrayd.bandcamp.com/album/the-unlawful-assembly"
+            },
+            "likes": [],
+            "timestamp": "2026-10-06T11:23:36.133208"
+        },
+        {
+            "id": 1791187043827,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "Firtan",
+            "album": "Helios",
+            "year": "2026",
+            "tags": [
+                "post",
+                "black",
+                "prog"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a0820479431_5.jpg",
+            "links": {
+                "Bandcamp": "https://firtan.bandcamp.com/album/helios"
+            },
+            "likes": [],
+            "timestamp": "2026-10-05T07:57:09.204043"
+        },
+        {
+            "id": 1791187060879,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "DVT",
+            "album": "To The Great Monolith III: Rifts",
+            "year": "2026",
+            "tags": [
+                "black",
+                "drone",
+                "noise",
+                "ambient",
+                "ritual"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a0046148583_5.jpg",
+            "links": {
+                "Bandcamp": "https://deathvoidterror.bandcamp.com/album/to-the-great-monolith-iii-rifts"
+            },
+            "likes": [],
+            "timestamp": "2026-10-02T09:53:47.316344"
+        },
+        {
+            "id": 1791187072153,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "Stryga",
+            "album": "Upon Stygian Wings",
+            "year": "2026",
+            "tags": [
+                "black",
+                "crust"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a4046210459_5.jpg",
+            "links": {
+                "Bandcamp": "https://stryga666.bandcamp.com/album/upon-stygian-wings"
+            },
+            "likes": [],
+            "timestamp": "2026-10-02T09:51:56.393930"
+        },
+        {
+            "id": 1790329137739,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "BOGSIDE SNIPER SQUADRON",
+            "album": "BOGSIDE SNIPER SQUADRON",
+            "year": "2026",
+            "tags": [
+                "death",
+                "black",
+                "irish"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a2003294583_5.jpg",
+            "links": {
+                "Bandcamp": "https://bogsidesnipersquadron.bandcamp.com/album/bogside-sniper-squadron"
+            },
+            "likes": [],
+            "timestamp": "2026-09-25T09:38:57.739954"
+        },
+        {
+            "id": 1790146431330,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "Sn\u011b\u0165",
+            "album": "V Ba\u017ein\u00e1ch V\u011bdom\u00ed",
+            "year": "2026",
+            "tags": [
+                "death"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a0739997162_5.jpg",
+            "links": {
+                "Bandcamp": "https://snet.bandcamp.com/album/v-ba-in-ch-v-dom"
+            },
+            "likes": [],
+            "timestamp": "2026-09-23T06:53:51.330019"
+        },
+        {
+            "id": 1790076184625,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "karnickelmesser",
+            "album": "straight pain",
+            "year": "2024",
+            "tags": [
+                "grind",
+                "death"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a4290929905_5.jpg",
+            "links": {
+                "Bandcamp": "https://karnickelmesser.bandcamp.com/album/straight-pain"
+            },
+            "likes": [],
+            "timestamp": "2026-09-22T11:23:04.625978"
+        },
+        {
+            "id": 1790073205364,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "The Bleeding",
+            "album": "Godless Communion",
+            "year": "2026",
+            "tags": [
+                "death",
+                "thrash"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a3483080989_5.jpg",
+            "links": {
+                "Bandcamp": "https://thebleeding.bandcamp.com/album/godless-communion"
+            },
+            "likes": [],
+            "timestamp": "2026-09-22T10:33:25.364664"
+        },
+        {
+            "id": 1790069444553,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "Nuclear Tomb",
+            "album": "Epoch Inhumane",
+            "year": "2026",
+            "tags": [
+                "thrash",
+                "death",
+                "crust"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a2376485082_5.jpg",
+            "links": {
+                "Bandcamp": "https://nucleartomb1.bandcamp.com/album/epoch-inhumane"
+            },
+            "likes": [],
+            "timestamp": "2026-09-22T09:30:44.553531"
+        },
+        {
+            "id": 1789717022059,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "RUNEMAGICK",
+            "album": "After Chaos: Nocturnal Vigil",
+            "year": "2026",
+            "tags": [
+                "death",
+                "doom"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a1940185381_5.jpg",
+            "links": {
+                "Bandcamp": "https://runemagick.bandcamp.com/album/after-chaos-nocturnal-vigil"
+            },
+            "likes": [],
+            "timestamp": "2026-09-18T07:37:02.059308"
+        },
+        {
+            "id": 1787922039135,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "NEKRODAWN",
+            "album": "Covenant Of Carnage",
+            "year": "2026",
+            "tags": [
+                "death"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a1316369906_5.jpg",
+            "links": {
+                "Bandcamp": "https://nekrodawn-war.bandcamp.com/album/covenant-of-carnage"
+            },
+            "likes": [],
+            "timestamp": "2026-08-28T13:00:39.135477"
+        },
+        {
+            "id": 1787816551283,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "Vomit Remnants",
+            "album": "Hyper Groove Brutality",
+            "year": "2017",
+            "tags": [
+                "brutal",
+                "death"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a1502573011_5.jpg",
+            "links": {
+                "Bandcamp": "https://uniqueleaderrecords.bandcamp.com/album/hyper-groove-brutality"
+            },
+            "likes": [],
+            "timestamp": "2026-08-27T07:42:31.283377"
+        },
+        {
+            "id": 1787734780729,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "Mekong Delta",
+            "album": "Mekong Delta",
+            "year": "1987",
+            "tags": [
+                "thrash",
+                "prog",
+                "heavy"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a1601883196_5.jpg",
+            "links": {
+                "Bandcamp": "https://mekongdelta.bandcamp.com/album/mekong-delta"
+            },
+            "likes": [],
+            "timestamp": "2026-08-26T08:59:40.729645"
+        },
+        {
+            "id": 1787732497519,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "Margarita Witch Cult",
+            "album": "Margarita Witch Cult",
+            "year": "2023",
+            "tags": [
+                "doom",
+                "stoner",
+                "rock"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a1846349097_5.jpg",
+            "links": {
+                "Bandcamp": "https://margaritawitchcult.bandcamp.com/album/margarita-witch-cult"
+            },
+            "likes": [],
+            "timestamp": "2026-08-26T08:21:37.519141"
+        },
+        {
+            "id": 1787729544114,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "Count Raven",
+            "album": "Destruction of the Void",
+            "year": "1992",
+            "tags": [
+                "doom",
+                "stoner"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a1763482174_5.jpg",
+            "links": {
+                "Bandcamp": "https://ihate.bandcamp.com/album/destruction-of-the-void"
+            },
+            "likes": [],
+            "timestamp": "2026-08-26T07:32:06.021314"
+        },
+        {
+            "id": 1787324065883,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "Faerie Ring",
+            "album": "FAERIE RING",
+            "year": "2026",
+            "tags": [
+                "doom",
+                "stoner",
+                "sludge"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a1533289765_5.jpg",
+            "links": {
+                "Bandcamp": "https://faeriering.bandcamp.com/album/faerie-ring"
+            },
+            "likes": [],
+            "timestamp": "2026-08-21T13:36:47.058401"
+        },
+        {
+            "id": 1787313372945,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "Tokyo Blade",
+            "album": "Hoist The Colours High",
+            "year": "2026",
+            "tags": [
+                "NWOBHM",
+                "heavy"
+            ],
+            "cover_url": "https://resources.tidal.com/images/54f0f90b/0e1b/47d8/b307/bbe55e186cde/640x640.jpg",
+            "links": {
+                "Tidal": "https://tidal.com/album/544712335/u",
+                "Bandcamp": "https://tokyobladeofficial.bandcamp.com/album/hoist-the-colours-high"
+            },
+            "likes": [],
+            "timestamp": "2026-08-21T11:56:12.945555"
+        },
+        {
+            "id": 1787313076968,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "Street Tombs",
+            "album": "Existence is Corruption",
+            "year": "2026",
+            "tags": [
+                "death"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a3265563997_5.jpg",
+            "links": {
+                "Bandcamp": "https://carbonizedrecords.bandcamp.com/album/existence-is-corruption"
+            },
+            "likes": [],
+            "timestamp": "2026-08-21T11:51:16.968913"
+        },
+        {
+            "id": 1787311712397,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "ABYSSAL RIFT",
+            "album": "Relics of Great Ash",
+            "year": "2026",
+            "tags": [
+                "death",
+                "doom",
+                "black"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a1693225450_5.jpg",
+            "links": {
+                "Bandcamp": "https://abyssalrift-label.bandcamp.com/album/relics-of-great-ash"
+            },
+            "likes": [],
+            "timestamp": "2026-08-21T11:28:32.397931"
+        },
+        {
+            "id": 1787310123883,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "Celophys",
+            "album": "Neanderthal",
+            "year": "2026",
+            "tags": [
+                "doom",
+                "stoner",
+                "sludge"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a0515772027_5.jpg",
+            "links": {
+                "Bandcamp": "https://robustfellow.bandcamp.com/album/celophys-neanderthal"
+            },
+            "likes": [],
+            "timestamp": "2026-08-21T11:01:52.922934"
+        },
+        {
+            "id": 1787309302483,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "HULDER",
+            "album": "Verbolgen",
+            "year": "2026",
+            "tags": [
+                "black",
+                "medieval",
+                "melodic"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a1965651751_5.jpg",
+            "links": {
+                "Bandcamp": "https://hulder.bandcamp.com/album/verbolgen"
+            },
+            "likes": [],
+            "timestamp": "2026-08-21T10:48:22.484004"
+        },
+        {
+            "id": 1787120895583,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "IRONFLAME",
+            "album": "Worlds to Conquer",
+            "year": "2026",
+            "tags": [
+                "heavy",
+                "nwobhm",
+                "power"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a3482002969_5.jpg",
+            "links": {
+                "Bandcamp": "https://ironflame.bandcamp.com/album/worlds-to-conquer"
+            },
+            "likes": [],
+            "timestamp": "2026-08-19T06:28:15.583740"
+        },
+        {
+            "id": 1787043376960,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "Lammoth",
+            "album": "Onward",
+            "year": "2026",
+            "tags": [
+                "black",
+                "hobbit"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a2574057637_5.jpg",
+            "links": {
+                "Bandcamp": "https://lammothofficial.bandcamp.com/album/onward"
+            },
+            "likes": [],
+            "timestamp": "2026-08-18T08:56:16.960282"
+        },
+        {
+            "id": 1786698198832,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "DEATH. VOID. TERROR",
+            "album": "To the Great Monolith 2.5",
+            "year": "2026",
+            "tags": [
+                "doom",
+                "occult",
+                "black",
+                "death",
+                "drone"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a2107713811_5.jpg",
+            "links": {
+                "Bandcamp": "https://sentientruin.bandcamp.com/album/to-the-great-monolith-25"
+            },
+            "likes": [],
+            "timestamp": "2026-08-14T09:01:49.391941"
+        },
+        {
+            "id": 1786532726647,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "Early Moods",
+            "album": "A Sinners Past",
+            "year": "2024",
+            "tags": [
+                "doom",
+                "heavy"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a2338172467_5.jpg",
+            "links": {
+                "Bandcamp": "https://earlymoods.bandcamp.com/album/a-sinners-past"
+            },
+            "likes": [],
+            "timestamp": "2026-08-12T11:05:26.647645"
+        },
+        {
+            "id": 1786532690416,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "Wayfarer",
+            "album": "World's Blood",
+            "year": "2022",
+            "tags": [
+                "black",
+                "western"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a1455452487_5.jpg",
+            "links": {
+                "Bandcamp": "https://wayfarercolorado.bandcamp.com/album/worlds-blood-24-bit-hd-audio"
+            },
+            "likes": [],
+            "timestamp": "2026-08-12T11:04:50.416049"
+        },
+        {
+            "id": 1786532581414,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "SpiritWorld",
+            "album": "DEATHWESTERN",
+            "year": "2022",
+            "tags": [
+                "death",
+                "thrash",
+                "hardcore",
+                "western"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a3742595568_5.jpg",
+            "links": {
+                "Bandcamp": "https://spiritworldprophet.bandcamp.com/album/deathwestern-24-bit-hd-audio"
+            },
+            "likes": [],
+            "timestamp": "2026-08-12T11:03:01.414355"
+        },
+        {
+            "id": 1786004476010,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "Brutal Blast",
+            "album": "Global Warming",
+            "year": "2026",
+            "tags": [
+                "thrash"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a4228353812_5.jpg",
+            "links": {
+                "Bandcamp": "https://brutalblast.bandcamp.com/album/global-warming"
+            },
+            "likes": [],
+            "timestamp": "2026-08-06T08:21:16.010124"
+        },
+        {
+            "id": 1786003412468,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "Berith",
+            "album": "Sworn To The Black Arts",
+            "year": "2026",
+            "tags": [
+                "black"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a3568107245_5.jpg",
+            "links": {
+                "Bandcamp": "https://templeofberith.bandcamp.com/album/sworn-to-the-black-arts"
+            },
+            "likes": [],
+            "timestamp": "2026-08-06T08:03:32.468673"
+        },
+        {
+            "id": 1785929572231,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "CYBORG ALIENS",
+            "album": "Mechanical Failure",
+            "year": "2025",
+            "tags": [
+                "grind"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a1769892202_5.jpg",
+            "links": {
+                "Bandcamp": "https://northern-forest-productions.bandcamp.com/album/mechanical-failure"
+            },
+            "likes": [],
+            "timestamp": "2026-08-05T11:32:52.231854"
+        },
+        {
+            "id": 1785841171718,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "Umbral Veil",
+            "album": "Dwell",
+            "year": "2026",
+            "tags": [
+                "death",
+                "doom"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a3878867951_5.jpg",
+            "links": {
+                "Bandcamp": "https://umbralveildeathdoom.bandcamp.com/album/dwell"
+            },
+            "likes": [],
+            "timestamp": "2026-08-04T10:59:31.718930"
+        },
+        {
+            "id": 1785832468490,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "Coprolith",
+            "album": "Putrescence",
+            "year": "2026",
+            "tags": [
+                "death"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a1013883453_5.jpg",
+            "links": {
+                "Bandcamp": "https://mesacounojo.bandcamp.com/album/putrescence"
+            },
+            "likes": [],
+            "timestamp": "2026-08-04T08:34:28.490268"
+        },
+        {
+            "id": 1785828254901,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "Sallow Moth",
+            "album": "Hydrophilous Brood",
+            "year": "2026",
+            "tags": [
+                "death",
+                "brutal"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a2364523669_5.jpg",
+            "links": {
+                "Bandcamp": "https://sallowmoth.bandcamp.com/album/hydrophilous-brood-2"
+            },
+            "likes": [],
+            "timestamp": "2026-08-04T07:24:14.901249"
+        },
+        {
+            "id": 1783517997727,
+            "author": "MorbidFragel",
+            "co_authors": [],
+            "artist": "Procession",
+            "album": "The Witch King",
+            "year": "2026",
+            "tags": [
+                "death"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a1174107219_5.jpg",
+            "links": {
+                "Bandcamp": "https://processiondeath.bandcamp.com/album/the-witch-king"
+            },
+            "likes": [],
+            "timestamp": "2026-07-08T13:39:57.727373"
+        },
+        {
+            "id": 1783497783875,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "Nunslaughter",
+            "album": "Satanic Chaos Legions",
+            "year": "2026",
+            "tags": [
+                "grind",
+                "death",
+                "black",
+                "thrash"
+            ],
+            "cover_url": "https://i.scdn.co/image/ab67616d0000b2734e0ab1102f5b4ede2c7d63df",
+            "links": {
+                "Spotify": "https://open.spotify.com/album/4DtzlwWpfl5KKPXMd62VD9?si=Ceq9tydQRIaeHajUINHN5w&utm_source=copy-link"
+            },
+            "likes": [],
+            "timestamp": "2026-07-08T08:03:03.875988"
+        },
+        {
+            "id": 1783324813521,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "Witchsorrow",
+            "album": "The Devil And All His Works",
+            "year": "2026",
+            "tags": [
+                "doom"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a3812797230_5.jpg",
+            "links": {
+                "Bandcamp": "https://witchsorrowdoom.bandcamp.com/album/the-devil-and-all-his-works"
+            },
+            "likes": [],
+            "timestamp": "2026-07-06T08:00:13.521633"
+        },
+        {
+            "id": 1783254271131,
+            "author": "MorbidFragel",
+            "co_authors": [],
+            "artist": "Mortem",
+            "album": "Morketid",
+            "year": "2026",
+            "tags": [
+                "black"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a3491107171_5.jpg",
+            "links": {
+                "Bandcamp": "https://peaceville.bandcamp.com/album/morketid"
+            },
+            "likes": [],
+            "timestamp": "2026-07-05T12:24:31.131449"
+        },
+        {
+            "id": 1783081294347,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "MANIARD",
+            "album": "Fragments Of Time",
+            "year": "2025",
+            "tags": [
+                "doom",
+                "stoner",
+                "sludge"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a0710146257_5.jpg",
+            "links": {
+                "Bandcamp": "https://maniard.bandcamp.com/album/fragments-of-time"
+            },
+            "likes": [],
+            "timestamp": "2026-07-03T12:21:34.347149"
+        },
+        {
+            "id": 1783067866135,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "Enter Self",
+            "album": "Awaken in Agony",
+            "year": "2000",
+            "tags": [
+                "technical",
+                "death"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a1847632804_5.jpg",
+            "links": {
+                "Bandcamp": "https://doomedtoobscurityrecords.bandcamp.com/album/awaken-in-agony"
+            },
+            "likes": [],
+            "timestamp": "2026-07-03T08:37:46.135939"
+        },
+        {
+            "id": 1782908943550,
+            "author": "metalmaniacsubtitulado",
+            "co_authors": [],
+            "artist": "Haggard",
+            "album": "Eppur si Muove",
+            "year": "2004",
+            "tags": [
+                "symphonic"
+            ],
+            "cover_url": "https://www.metal-archives.com/images/4/2/1/0/42106.jpg",
+            "links": {
+                "Spotify": "https://open.spotify.com/intl-es/artist/7wHPtfK57nbFkg3k16BV5O"
+            },
+            "likes": [
+                "metalmaniacsubtitulado"
+            ],
+            "timestamp": "2026-07-01T12:29:03.550616"
+        },
+        {
+            "id": 1782908238268,
+            "author": "metalmaniacsubtitulado",
+            "co_authors": [],
+            "artist": "Mithotyn",
+            "album": "King of the Distant Forest",
+            "year": "1998",
+            "tags": [
+                "viking",
+                "black"
+            ],
+            "cover_url": "Spotify|https://open.spotify.com/album/63at6lc5n2HUpu1frLUEm9?si=i-mTQ8W_QOabOmO_MeKg4w",
+            "links": {
+                "Spotify": "https://open.spotify.com/album/63at6lc5n2HUpu1frLUEm9?si=i-mTQ8W_QOabOmO_MeKg4w"
+            },
+            "likes": [
+                "metalmaniacsubtitulado"
+            ],
+            "timestamp": "2026-06-30T14:36:21.753433"
+        },
+        {
+            "id": 1782377522541,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "UNRAVEL",
+            "album": "Demo 2015",
+            "year": "2015",
+            "tags": [
+                "death"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a3032803254_5.jpg",
+            "links": {
+                "Bandcamp": "https://asbestosdeathrecords.bandcamp.com/album/unravel-demo-2015-tape-adr012"
+            },
+            "likes": [],
+            "timestamp": "2026-06-25T08:51:17.755524"
+        },
+        {
+            "id": 1782373346830,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "Earth Crisis",
+            "album": "Destroy The Machines",
+            "year": "1995",
+            "tags": [
+                "crossover",
+                "metal core",
+                "hardcore"
+            ],
+            "cover_url": "https://resources.tidal.com/images/871e9c52/cd64/4832/ad83/9ec77f886278/640x640.jpg",
+            "links": {
+                "Tidal": "https://tidal.com/album/178629705/u"
+            },
+            "likes": [
+                "metalmaniacsubtitulado"
+            ],
+            "timestamp": "2026-06-25T07:42:26.830459"
+        },
+        {
+            "id": 1782295440978,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "Ripping Corpse",
+            "album": "Dreaming with the Dead",
+            "year": "1990",
+            "tags": [
+                "death"
+            ],
+            "cover_url": "https://resources.tidal.com/images/f5e75a9e/d9a5/4a0b/8d23/75a6bb4d80d5/640x640.jpg",
+            "links": {
+                "Tidal": "https://tidal.com/album/304770751/u"
+            },
+            "likes": [
+                "metalmaniacsubtitulado"
+            ],
+            "timestamp": "2026-06-24T10:04:00.978899"
+        },
+        {
+            "id": 1782206390741,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "Hobbs' Angel of Death",
+            "album": "Hobb's Angel of Death",
+            "year": "1988",
+            "tags": [
+                "thrash"
+            ],
+            "cover_url": "https://resources.tidal.com/images/31be049c/3315/4799/ae71/fa796c96c0a2/640x640.jpg",
+            "links": {
+                "Tidal": "https://tidal.com/album/8972685/u"
+            },
+            "likes": [
+                "metalmaniacsubtitulado"
+            ],
+            "timestamp": "2026-06-23T09:19:50.741697"
+        },
+        {
+            "id": 1782202687379,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "DUIR",
+            "album": "Catarsi",
+            "year": "2026",
+            "tags": [
+                "black",
+                "folk"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a0930962508_5.jpg",
+            "links": {
+                "Bandcamp": "https://duir.bandcamp.com/album/catarsi"
+            },
+            "likes": [],
+            "timestamp": "2026-06-23T08:18:07.379110"
+        },
+        {
+            "id": 1781874259112,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "Inferi",
+            "album": "Heaven Wept",
+            "year": "2026",
+            "tags": [
+                "death",
+                "technical"
+            ],
+            "cover_url": "https://resources.tidal.com/images/3a21444b/4004/4791/bf71/158e61c5119d/640x640.jpg",
+            "links": {
+                "Tidal": "https://tidal.com/album/487612845/u"
+            },
+            "likes": [
+                "metalmaniacsubtitulado"
+            ],
+            "timestamp": "2026-06-19T13:04:19.112061"
+        },
+        {
+            "id": 1781858630633,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "Cutthroat",
+            "album": "Invoking Terror",
+            "year": "2026",
+            "tags": [
+                "thrash",
+                "speed"
+            ],
+            "cover_url": "https://resources.tidal.com/images/0dff1c78/4d7f/4bba/a3b9/696927110903/640x640.jpg",
+            "links": {
+                "Tidal": "https://tidal.com/album/511814521/u"
+            },
+            "likes": [],
+            "timestamp": "2026-06-19T08:43:50.633446"
+        },
+        {
+            "id": 1781858594151,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "Defenestration",
+            "album": "Rotting Antefix",
+            "year": "2026",
+            "tags": [
+                "death"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a0362951157_5.jpg",
+            "links": {
+                "Bandcamp": "https://defenestration204.bandcamp.com/album/rotting-antefix-2"
+            },
+            "likes": [],
+            "timestamp": "2026-06-19T08:43:14.151629"
+        },
+        {
+            "id": 1781692530765,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "Xorsist",
+            "album": "Aberrations",
+            "year": "2026",
+            "tags": [
+                "death"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a0240080908_5.jpg",
+            "links": {
+                "Bandcamp": "https://hammerheart.bandcamp.com/album/aberrations"
+            },
+            "likes": [],
+            "timestamp": "2026-06-17T10:35:30.765167"
+        },
+        {
+            "id": 1781603808589,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "Impious Throne",
+            "album": "Sadism",
+            "year": "2026",
+            "tags": [
+                "black"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a2383604336_5.jpg",
+            "links": {
+                "Bandcamp": "https://impiousthrone.bandcamp.com/album/sadism-2"
+            },
+            "likes": [],
+            "timestamp": "2026-06-16T09:56:48.589599"
+        },
+        {
+            "id": 1781596763845,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "Udr\u0119ka",
+            "album": "Nieistnienie",
+            "year": "2026",
+            "tags": [
+                "black",
+                "death"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a2466669512_5.jpg",
+            "links": {
+                "Bandcamp": "https://udreka.bandcamp.com/album/nieistnienie"
+            },
+            "likes": [],
+            "timestamp": "2026-06-16T07:59:23.845061"
+        },
+        {
+            "id": 1781512810797,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "Lightlorn",
+            "album": "The Ebb and Flow of Galactic Tides",
+            "year": "2026",
+            "tags": [
+                "black",
+                "atmospheric",
+                "cosmic"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a4291843627_5.jpg",
+            "links": {
+                "Bandcamp": "https://lightlorn.bandcamp.com/album/the-ebb-and-flow-of-galactic-tides"
+            },
+            "likes": [],
+            "timestamp": "2026-06-15T08:40:10.797181"
+        },
+        {
+            "id": 1780825525938,
+            "author": "MorbidFragel",
+            "co_authors": [],
+            "artist": "King Potenaz",
+            "album": "Arcane Desert Rituals Vol.2",
+            "year": "2026",
+            "tags": [
+                "doom",
+                "stoner",
+                "psychedelic",
+                "occult"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a3595719226_5.jpg",
+            "links": {
+                "Bandcamp": "https://kingpotenaz.bandcamp.com/album/arcane-desert-rituals-vol-2"
+            },
+            "likes": [],
+            "timestamp": "2026-06-07T09:45:25.938029"
+        },
+        {
+            "id": 1780771568047,
+            "author": "metalmaniacsubtitulado",
+            "co_authors": [
+                "admin"
+            ],
+            "artist": "Scald",
+            "album": "Will of the Gods is Great Power",
+            "year": "1997",
+            "tags": [
+                "epic",
+                "doom"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a0586721081_2.jpg",
+            "links": {
+                "Bandcamp": "https://scaldepicdoom.bandcamp.com/album/will-of-the-gods-is-great-power",
+                "Spotify": "https://open.spotify.com/intl-es/album/33ADD53a2BoG60Cqx0UFyu?si=xle0VikmTh25SIw4mCe-XA"
+            },
+            "likes": [
+                "metalmaniacsubtitulado"
+            ],
+            "timestamp": "2026-06-06T12:52:32.659986"
+        },
+        {
+            "id": 1780771606229,
+            "author": "metalmaniacsubtitulado",
+            "co_authors": [],
+            "artist": "Intestine Baalism",
+            "album": "An Anatomy of the Beast",
+            "year": "1997",
+            "tags": [
+                "melodeath"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a2275200677_2.jpg",
+            "links": {
+                "Bandcamp": "https://sevared.bandcamp.com/album/an-anatomy-of-the-beast",
+                "Spotify": "https://open.spotify.com/intl-es/album/58nkOuvpfEEM0IvrFSjwUt?si=xULcVG-OQPujEDRJZlMrig"
+            },
+            "likes": [
+                "metalmaniacsubtitulado"
+            ],
+            "timestamp": "2026-06-06T11:09:27.964998"
+        },
+        {
+            "id": 1780771709554,
+            "author": "metalmaniacsubtitulado",
+            "co_authors": [],
+            "artist": "Messa",
+            "album": "The Spin",
+            "year": "2025",
+            "tags": [
+                "doom",
+                "rock"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a2437472607_2.jpg",
+            "links": {
+                "Bandcamp": "https://messa.bandcamp.com/album/the-spin",
+                "Spotify": "https://open.spotify.com/intl-es/album/0jurOscZOHpLilkFiiGZIX?si=7lYsoFe5QSKP2AUEP10rWg"
+            },
+            "likes": [
+                "metalmaniacsubtitulado"
+            ],
+            "timestamp": "2026-06-06T10:34:21.496582"
+        },
+        {
+            "id": 1780771739731,
+            "author": "metalmaniacsubtitulado",
+            "co_authors": [],
+            "artist": "Primitive Man",
+            "album": "Observance",
+            "year": "2025",
+            "tags": [
+                "death",
+                "doom",
+                "sludge",
+                "noise"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a0634003591_2.jpg",
+            "links": {
+                "Bandcamp": "https://primitivemandoom.bandcamp.com/album/observance",
+                "Spotify": "https://open.spotify.com/intl-es/album/6iiIYpwooxuXeKHmwRHKRf?si=XGdn3GXcRq2jovJTOMBvGQ"
+            },
+            "likes": [
+                "metalmaniacsubtitulado"
+            ],
+            "timestamp": "2026-06-06T10:28:37.902100"
+        },
+        {
+            "id": 1780771674504,
+            "author": "metalmaniacsubtitulado",
+            "co_authors": [],
+            "artist": "Wolves in the Throne Room",
+            "album": "Two Hunters",
+            "year": "2007",
+            "tags": [
+                "atmospheric",
+                "black"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a1456467513_2.jpg",
+            "links": {
+                "Bandcamp": "https://wolvesinthethroneroom.bandcamp.com/album/two-hunters",
+                "Spotify": "https://open.spotify.com/intl-es/album/0XcUYlIr524SvNlpbf50J3?si=57fI0V9aSAGfb5IAghI2eQ"
+            },
+            "likes": [
+                "metalmaniacsubtitulado"
+            ],
+            "timestamp": "2026-06-06T10:22:55.035928"
+        },
+        {
+            "id": 1789557506393,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "Egregore",
+            "album": "It Echoes In The Wild",
+            "year": "2026",
+            "tags": [
+                "black #death #doom #heavy"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a1691434190_5.jpg",
+            "links": {
+                "Bandcamp": "https://20buckspin.bandcamp.com/album/it-echoes-in-the-wild"
+            },
+            "likes": [],
+            "timestamp": "2026-06-06T09:55:18.747061"
+        },
+        {
+            "id": 1780774912863,
+            "author": "metalmaniacsubtitulado",
+            "co_authors": [],
+            "artist": "Estatic Fear",
+            "album": "A Sombre Dance",
+            "year": "1999",
+            "tags": [
+                "symphonic",
+                "doom",
+                "gothic"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a1274880773_2.jpg",
+            "links": {
+                "Spotify": "https://open.spotify.com/intl-es/album/1pdHnlAzb2UCl5ahsKFOwc?si=qH6hBAucQ9uAOiPj1dJiPQ"
+            },
+            "likes": [
+                "metalmaniacsubtitulado"
+            ],
+            "timestamp": "2026-06-05T20:17:40.874318"
+        },
+        {
+            "id": 1780774848918,
+            "author": "metalmaniacsubtitulado",
+            "co_authors": [],
+            "artist": "Esoctrilihum",
+            "album": "Dy'th Requiem for the Serpent Telepath",
+            "year": "2021",
+            "tags": [
+                "black/death",
+                "avant-garde"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a3549957364_2.jpg",
+            "links": {
+                "Bandcamp": "https://i-voidhangerrecords.bandcamp.com/album/dyth-requiem-for-the-serpent-telepath",
+                "Spotify": "https://open.spotify.com/intl-es/album/0nvBdatjtKvBHTrCzGeLR7?si=yy11gmKNSs-xlXxB11KhQw"
+            },
+            "likes": [
+                "metalmaniacsubtitulado"
+            ],
+            "timestamp": "2026-06-05T17:02:50.963751"
+        },
+        {
+            "id": 1780774810972,
+            "author": "metalmaniacsubtitulado",
+            "co_authors": [],
+            "artist": "Mithras",
+            "album": "Worlds Beyond the Veil",
+            "year": "2003",
+            "tags": [
+                "avant-garde",
+                "death"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a2112289082_2.jpg",
+            "links": {
+                "Bandcamp": "https://mithrasuk.bandcamp.com/album/worlds-beyond-the-veil",
+                "Spotify": "https://open.spotify.com/intl-es/album/4HCwuGxZk00N6b1WbWwkIU?si=DASJBNqyQt2Qj-_jbiXMxw"
+            },
+            "likes": [
+                "metalmaniacsubtitulado"
+            ],
+            "timestamp": "2026-06-05T11:29:07.101012"
+        },
+        {
+            "id": 1780775069314,
+            "author": "metalmaniacsubtitulado",
+            "co_authors": [],
+            "artist": "Schammasch",
+            "album": "Triangle",
+            "year": "2016",
+            "tags": [
+                "avant-garde",
+                "black",
+                "death"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a0568689905_2.jpg",
+            "links": {
+                "Bandcamp": "https://schammasch.bandcamp.com/album/--4",
+                "Spotify": "https://open.spotify.com/intl-es/album/08pUbf5AYJ38OpjpPKoXpr?si=seuI2HPSS56zLUDzsPH37A"
+            },
+            "likes": [
+                "metalmaniacsubtitulado"
+            ],
+            "timestamp": "2026-06-05T10:54:56.295496"
+        },
+        {
+            "id": 1780642579241,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "Tumulus Mound",
+            "album": "Demo",
+            "year": "2026",
+            "tags": [
+                "death"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a2931847719_5.jpg",
+            "links": {
+                "Bandcamp": "https://tumulusmound.bandcamp.com/album/demo"
+            },
+            "likes": [],
+            "timestamp": "2026-06-05T06:56:19.241161"
+        },
+        {
+            "id": 1780775055568,
+            "author": "metalmaniacsubtitulado",
+            "co_authors": [],
+            "artist": "Maudlin of the Well",
+            "album": "Bath",
+            "year": "2001",
+            "tags": [
+                "prog",
+                "avant-garde"
+            ],
+            "cover_url": "https://upload.wikimedia.org/wikipedia/en/f/f0/Bath_%282001.jpg",
+            "links": {
+                "Spotify": "https://open.spotify.com/album/2wA3MvoZFWXgOJqoY5ebyK?si=2kiSozpRSySnjYJGxtktAQ"
+            },
+            "likes": [
+                "metalmaniacsubtitulado"
+            ],
+            "timestamp": "2026-06-04T12:32:20.156172"
+        },
+        {
+            "id": 1780773975349,
+            "author": "metalmaniacsubtitulado",
+            "co_authors": [],
+            "artist": "Mourning Beloveth",
+            "album": "The Sullen Sulcus",
+            "year": "2002",
+            "tags": [
+                "death",
+                "doom"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a0318324347_2.jpg",
+            "links": {
+                "Spotify": "https://open.spotify.com/album/0uFpBXxVpI9Wx452tE7FZW?si=zrxnfj8AQQebJC1Iv_gL-w"
+            },
+            "likes": [
+                "metalmaniacsubtitulado"
+            ],
+            "timestamp": "2026-06-04T12:25:11.650577"
+        },
+        {
+            "id": 1780562199877,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "Wormsden",
+            "album": "Devotion Of The Cursed",
+            "year": "2026",
+            "tags": [
+                "black"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a1175269846_5.jpg",
+            "links": {
+                "Bandcamp": "https://svanrenne.bandcamp.com/album/devotion-of-the-cursed"
+            },
+            "likes": [],
+            "timestamp": "2026-06-04T08:36:39.877990"
+        },
+        {
+            "id": 1780554445964,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "BLACK KIRIN",
+            "album": "National Trauma / \u54c0\u90e2",
+            "year": "2016",
+            "tags": [
+                "black",
+                "folk"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a1633293842_5.jpg",
+            "links": {
+                "Bandcamp": "https://blackkirincn.bandcamp.com/album/national-trauma"
+            },
+            "likes": [],
+            "timestamp": "2026-06-04T06:27:25.964853"
+        },
+        {
+            "id": 1780773024408,
+            "author": "metalmaniacsubtitulado",
+            "co_authors": [],
+            "artist": "Mystic Circle",
+            "album": "Infernal Satanic Verses",
+            "year": "1999",
+            "tags": [
+                "melodic black"
+            ],
+            "cover_url": "https://i.discogs.com/s4sCVm2Q9FQv7K08n5_mkMTdTX6mUSaFCkjh3X3Bv5U/rs:fit/g:sm/q:40/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQxNzYy/MC0xNDU0OTYxMjQ0/LTc1NzAuanBlZw.jpeg",
+            "links": {
+                "Spotify": "https://open.spotify.com/album/3ekjS8YDpR7voUACMwExy6?si=sD1tiG4rQVy7d4dwidgdQg"
+            },
+            "likes": [
+                "metalmaniacsubtitulado",
+                "admin"
+            ],
+            "timestamp": "2026-06-03T18:32:06.118055"
+        },
+        {
+            "id": 1780772944586,
+            "author": "metalmaniacsubtitulado",
+            "co_authors": [],
+            "artist": "Daylight Dies",
+            "album": "Dismantling Devotion ",
+            "year": "2006",
+            "tags": [
+                "melodic death",
+                "death/doom"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a2159485788_2.jpg",
+            "links": {
+                "Spotify": "https://open.spotify.com/album/5A6JXHszSxHhIWAj7z4sp8?si=_dwZtAhGT0u00wi0hNIsbw"
+            },
+            "likes": [
+                "metalmaniacsubtitulado"
+            ],
+            "timestamp": "2026-06-03T18:26:45.513770"
+        },
+        {
+            "id": 1780772223381,
+            "author": "metalmaniacsubtitulado",
+            "co_authors": [],
+            "artist": "Woods of Ypres ",
+            "album": "Woods 5: Grey Skies and Electric Light ",
+            "year": "2012",
+            "tags": [
+                "melodic black",
+                "gothic",
+                "doom"
+            ],
+            "cover_url": "https://upload.wikimedia.org/wikipedia/en/thumb/1/1f/Woods_V%2C_Grey_Skies_%26_Electric_Light.jpeg/250px-Woods_V%2C_Grey_Skies_%26_Electric_Light.jpeg",
+            "links": {
+                "Spotify": "https://open.spotify.com/album/0Rap0bS5EZeaKFoma3tjGs?si=CPfdd14oRiK8yMug6qGHKA"
+            },
+            "likes": [
+                "metalmaniacsubtitulado",
+                "pephorror"
+            ],
+            "timestamp": "2026-06-03T18:18:16.630129"
+        },
+        {
+            "id": 1780503174671,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "FUNEBRARUM",
+            "album": "Beckoning the Void of Eternal Silence",
+            "year": "2026",
+            "tags": [
+                "death"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a3189123727_5.jpg",
+            "links": {
+                "Bandcamp": "https://funebrarum-death-metal.bandcamp.com/album/beckoning-the-void-of-eternal-silence",
+                "Spotify": "https://open.spotify.com/album/6ouZqodBZGLP6W76VAeYx4?si=selkXSelTQqFOiTZORiafA"
+            },
+            "likes": [
+                "metalmaniacsubtitulado"
+            ],
+            "timestamp": "2026-06-03T15:22:51.451327"
+        },
+        {
+            "id": 1780185050035,
+            "author": "MorbidFragel",
+            "co_authors": [],
+            "artist": "Gouge",
+            "album": "Pure Deathfuck EP",
+            "year": "2026",
+            "tags": [
+                "death"
+            ],
+            "cover_url": "https://i.scdn.co/image/ab67616d0000b2737aff92a2979bdb7179f6fa99",
+            "links": {
+                "Spotify": "https://open.spotify.com/intl-es/album/7jKCwfItePZotlN42ufWbt?si=c4KMfEh3Q5mEaPprkqKdOQ",
+                "Bandcamp": "https://gouge-norway.bandcamp.com/album/pure-deathfuck"
+            },
+            "likes": [],
+            "timestamp": "2026-05-30T23:50:19.263852"
+        },
+        {
+            "id": 1780183879838,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "Abominog",
+            "album": "Chaos Unleashed",
+            "year": "1995",
+            "tags": [
+                "death",
+                "grind"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a1375634175_16.jpg",
+            "links": {
+                "Ampwall": "https://ampwall.com/a/molddominion/album/chaos-unleashed"
+            },
+            "likes": [],
+            "timestamp": "2026-05-30T23:27:39.764427"
+        },
+        {
+            "id": 1780772103933,
+            "author": "metalmaniacsubtitulado",
+            "co_authors": [],
+            "artist": "Theatre of Tragedy",
+            "album": "A\u00e9gis",
+            "year": "1998",
+            "tags": [
+                "gothic",
+                "death",
+                "doom",
+                "deathdoom"
+            ],
+            "cover_url": "https://upload.wikimedia.org/wikipedia/en/thumb/3/39/Aegiscover.jpg/250px-Aegiscover.jpg",
+            "links": {
+                "Spotify": "https://open.spotify.com/album/2nPrqxgMHaDfqW7VjuQYGE?si=rwn3SjzlSlaF1Psl-CR75Q"
+            },
+            "likes": [
+                "metalmaniacsubtitulado",
+                "pephorror"
+            ],
+            "timestamp": "2026-05-30T17:11:33.810687"
+        },
+        {
+            "id": 1780772054656,
+            "author": "metalmaniacsubtitulado",
+            "co_authors": [],
+            "artist": "Lord Mantis",
+            "album": "Death Mask",
+            "year": "2014",
+            "tags": [
+                "blackened",
+                "sludge"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a0359147777_2.jpg",
+            "links": {
+                "Spotify": "https://open.spotify.com/album/3lIiMLGEeHJZgLvNx4GxaJ?si=v5ThO3Q3RgWlXr-uReuDSw"
+            },
+            "likes": [
+                "metalmaniacsubtitulado",
+                "pephorror",
+                "admin"
+            ],
+            "timestamp": "2026-05-30T16:55:21.114346"
+        },
+        {
+            "id": 1780772028695,
+            "author": "metalmaniacsubtitulado",
+            "co_authors": [],
+            "artist": "Thantifaxath ",
+            "album": "Hive Mind Narcosis",
+            "year": "2023",
+            "tags": [
+                "avant-garde",
+                "black"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a3502633251_2.jpg",
+            "links": {
+                "Spotify": "https://open.spotify.com/album/0fHlCCZGxN7vytpdEuZRy2?si=yNmvGaQRT-26SImYHJyIWg"
+            },
+            "likes": [
+                "metalmaniacsubtitulado",
+                "pephorror"
+            ],
+            "timestamp": "2026-05-30T16:15:29.926687"
+        },
+        {
+            "id": 1780771984684,
+            "author": "metalmaniacsubtitulado",
+            "co_authors": [],
+            "artist": "Profanatica ",
+            "album": "Profanatitas de Domonatia",
+            "year": "2007",
+            "tags": [
+                "black",
+                "trvekvlt",
+                "usbm"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a0382435935_5.jpg",
+            "links": {
+                "Spotify": "https://open.spotify.com/album/1Nbm95Cp7z006vX11n0RD5?si=my9kVZbTRK2YgNoWlBR9AA"
+            },
+            "likes": [
+                "metalmaniacsubtitulado"
+            ],
+            "timestamp": "2026-05-30T16:06:53.028454"
+        },
+        {
+            "id": 1780771920067,
+            "author": "metalmaniacsubtitulado",
+            "co_authors": [],
+            "artist": "Cruachan ",
+            "album": "Pagan",
+            "year": "2004",
+            "tags": [
+                "celtic",
+                "pagan",
+                "folk",
+                "black"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a3507585077_2.jpg",
+            "links": {
+                "Spotify": "https://open.spotify.com/album/5GAYes4byXUp51gyfT3A7x?si=7HDOMf33Sy-gL8EKngG_gQ",
+                "Bandcamp": "https://cruachanband.bandcamp.com/album/pagan"
+            },
+            "likes": [
+                "metalmaniacsubtitulado"
+            ],
+            "timestamp": "2026-05-30T16:02:43.930032"
+        },
+        {
+            "id": 1780771843097,
+            "author": "metalmaniacsubtitulado",
+            "co_authors": [
+                "admin"
+            ],
+            "artist": "Bal-Sagoth",
+            "album": "The Power Cosmic",
+            "year": "1999",
+            "tags": [
+                "symphonic",
+                "black"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a4019704541_5.jpg",
+            "links": {
+                "Bandcamp": "https://bal-sagoth-band.bandcamp.com/album/the-power-cosmic",
+                "Spotify": "https://open.spotify.com/album/0RFsyGDZi5v6c2ocwrfiEg?si=f1F_CxBwTMyXZ40JqcKfaQ"
+            },
+            "likes": [
+                "metalmaniacsubtitulado",
+                "pephorror"
+            ],
+            "timestamp": "2026-05-30T15:52:52.903424"
+        },
+        {
+            "id": 1779967520608,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "INTERNAL BLEEDING",
+            "album": "Settle All Scores",
+            "year": "2025",
+            "tags": [
+                "death",
+                "brutal"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a4225759784_5.jpg",
+            "links": {
+                "Bandcamp": "https://ib-maggotstomp.bandcamp.com/album/settle-all-scores"
+            },
+            "likes": [
+                "metalmaniacsubtitulado"
+            ],
+            "timestamp": "2026-05-28T11:25:20.608121"
+        },
+        {
+            "id": 1779916370031,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "GROND",
+            "album": "The Temple",
+            "year": "2026",
+            "tags": [
+                "death"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a0323865171_5.jpg",
+            "links": {
+                "Bandcamp": "https://grond.bandcamp.com/album/the-temple-2026"
+            },
+            "likes": [],
+            "timestamp": "2026-05-27T21:12:50.031207"
+        },
+        {
+            "id": 1779904186909,
+            "author": "MorbidFragel",
+            "co_authors": [],
+            "artist": "Phobophilic",
+            "album": "ENVELOPING ABSURDITY",
+            "year": "2022",
+            "tags": [
+                "death"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a1371009819_5.jpg",
+            "links": {
+                "Bandcamp": "https://phobophilic.bandcamp.com/album/enveloping-absurdity"
+            },
+            "likes": [],
+            "timestamp": "2026-05-27T17:49:46.909330"
+        },
+        {
+            "id": 1779817025128,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "Rippikoulu",
+            "album": "Musta seremonia (Reissue)",
+            "year": "2014",
+            "tags": [
+                "death",
+                "doom"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a2801562438_5.jpg",
+            "links": {
+                "Spotify": "https://open.spotify.com/album/7eheMJVrG6qmG4NxR3MkXu?si=qyd5Uiq_TleUTjLiSm_aGg",
+                "Bandcamp": "https://rippikoulu.bandcamp.com/album/musta-seremonia"
+            },
+            "likes": [
+                "guest",
+                "metalmaniacsubtitulado"
+            ],
+            "timestamp": "2026-05-26T17:35:27.003038"
+        },
+        {
+            "id": 1779698284657,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "Pio\u0142un",
+            "album": "Exolvuntur",
+            "year": "2026",
+            "tags": [
+                "black"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a1514571499_5.jpg",
+            "links": {
+                "Bandcamp": "https://malignantvoices.bandcamp.com/album/exolvuntur"
+            },
+            "likes": [],
+            "timestamp": "2026-05-25T08:38:04.657362"
+        },
+        {
+            "id": 1779697549475,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "Hexenaltar",
+            "album": "Bestial Damnation EP",
+            "year": "2023",
+            "tags": [
+                "black",
+                "thrash",
+                "speed"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a2539328002_5.jpg",
+            "links": {
+                "Bandcamp": "https://hexenaltar.bandcamp.com/album/bestial-damnation-ep"
+            },
+            "likes": [],
+            "timestamp": "2026-05-25T08:25:49.475149"
+        },
+        {
+            "id": 1779695205213,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "Fortification",
+            "album": "Don't Question Our Authority EP",
+            "year": "2026",
+            "tags": [
+                "death",
+                "thrash"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a2176602148_5.jpg",
+            "links": {
+                "Bandcamp": "https://fortification.bandcamp.com/album/dont-question-our-authority"
+            },
+            "likes": [],
+            "timestamp": "2026-05-25T07:46:45.213545"
+        },
+        {
+            "id": 1779627383351,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "Wargasm",
+            "album": "Why Play Around?",
+            "year": "1988",
+            "tags": [
+                "thrash"
+            ],
+            "cover_url": "https://i.scdn.co/image/ab67616d0000b273c0b52c93235afb9a3f2cf2cf",
+            "links": {
+                "Spotify": "https://open.spotify.com/album/73CyBKOKNreogbkchSQpyM?si=rKv5_CQATYiV4CmaZdo82A"
+            },
+            "likes": [
+                "metalmaniacsubtitulado"
+            ],
+            "timestamp": "2026-05-24T12:56:23.351399"
+        },
+        {
+            "id": 1779533574258,
+            "author": "MorbidFragel",
+            "co_authors": [],
+            "artist": "Misery Index",
+            "album": "Retaliate",
+            "year": "2003",
+            "tags": [
+                "death",
+                "grind"
+            ],
+            "cover_url": "https://i.scdn.co/image/ab67616d0000b2733140868a63573565bd481333",
+            "links": {
+                "Spotify": "https://open.spotify.com/intl-es/album/4vwmW4KbyyiMnXYLyCrMPs",
+                "Bandcamp": "https://miseryindex.bandcamp.com/album/retaliate"
+            },
+            "likes": [
+                "metalmaniacsubtitulado"
+            ],
+            "timestamp": "2026-05-23T10:52:54.258565"
+        },
+        {
+            "id": 1779476466105,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "Lecherus Nocturne",
+            "album": "Behold Almighty Doctrine",
+            "year": "2013",
+            "tags": [
+                "death",
+                "black"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a3397046863_2.jpg",
+            "links": {
+                "YT Music": "https://music.youtube.com/playlist?list=OLAK5uy_m6ir7P8exmpZM91PO3ZrwPRnp4llJsv7I&si=dmuoek_0KQIOeK7a",
+                "Bandcamp": "https://lecherousnocturne666.bandcamp.com/album/behold-almighty-doctrine"
+            },
+            "likes": [
+                "metalmaniacsubtitulado"
+            ],
+            "timestamp": "2026-05-22T19:00:21.032751"
+        },
+        {
+            "id": 1779440662236,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "Antiverse",
+            "album": "Antiverse - Under the Regolith",
+            "year": "2018",
+            "tags": [
+                "death",
+                "melodic",
+                "blackened"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a2960576577_5.jpg",
+            "links": {
+                "Bandcamp": "https://seeingredrecords.bandcamp.com/album/antiverse-under-the-regolith"
+            },
+            "likes": [],
+            "timestamp": "2026-05-22T09:04:22.236440"
+        },
+        {
+            "id": 1779436441290,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "DESECRESY",
+            "album": "The Secret of Death",
+            "year": "2026",
+            "tags": [
+                "death"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a4047011316_5.jpg",
+            "links": {
+                "Bandcamp": "https://xtreemmusic.bandcamp.com/album/the-secret-of-death"
+            },
+            "likes": [],
+            "timestamp": "2026-05-22T07:54:01.290098"
+        },
+        {
+            "id": 1779177400204,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "Lifelover",
+            "album": "Sjukdom",
+            "year": "2011",
+            "tags": [
+                "black"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a2647906359_5.jpg",
+            "links": {
+                "Bandcamp": "https://lifelover.bandcamp.com/album/sjukdom"
+            },
+            "likes": [
+                "metalmaniacsubtitulado"
+            ],
+            "timestamp": "2026-05-19T07:56:40.204415"
+        },
+        {
+            "id": 1779095033474,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "Corrossive",
+            "album": "Inmortuae",
+            "year": "2026",
+            "tags": [
+                "death"
+            ],
+            "cover_url": "https://resources.tidal.com/images/12477e3e/eb3c/4168/924a/fb32a75d3e0d/640x640.jpg",
+            "links": {
+                "Tidal": "https://tidal.com/album/495696781/u"
+            },
+            "likes": [],
+            "timestamp": "2026-05-18T08:38:19.055200"
+        },
+        {
+            "id": 1779095015182,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "Corrosive",
+            "album": "Wrath Of The Witch",
+            "year": "2023",
+            "tags": [
+                "death"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a3162562024_5.jpg",
+            "links": {
+                "Bandcamp": "https://corrosivemr.bandcamp.com/album/wrath-of-the-witch"
+            },
+            "likes": [],
+            "timestamp": "2026-05-18T08:37:46.883193"
+        },
+        {
+            "id": 1778943179111,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "Morgoth",
+            "album": "Resurrection Absurd / The Eternal Fall",
+            "year": "1991",
+            "tags": [
+                "death"
+            ],
+            "cover_url": "https://i.scdn.co/image/ab67616d0000b27313b1f1e197e4cdb4407a2387",
+            "links": {
+                "Spotify": "https://open.spotify.com/album/1Gb15m1mFIWaNIsPqEKS4B?si=m6bctw_OT4ektnbWzdk1gw"
+            },
+            "likes": [
+                "metalmaniacsubtitulado"
+            ],
+            "timestamp": "2026-05-16T14:52:59.111963"
+        },
+        {
+            "id": 1778836824765,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "Arroganz",
+            "album": "Death Doom Punks",
+            "year": "2026",
+            "tags": [
+                "death",
+                "doom",
+                "thrash"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a3476289932_5.jpg",
+            "links": {
+                "Bandcamp": "https://arroganz.bandcamp.com/album/death-doom-punks"
+            },
+            "likes": [],
+            "timestamp": "2026-05-15T09:20:24.765437"
+        },
+        {
+            "id": 1778824538261,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "GOZU",
+            "album": "Gozu VI",
+            "year": "2026",
+            "tags": [
+                "stoner",
+                "rock",
+                "heavy",
+                "doom"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a4105208719_5.jpg",
+            "links": {
+                "Bandcamp": "https://gozu.bandcamp.com/album/gozu-vi"
+            },
+            "likes": [],
+            "timestamp": "2026-05-15T05:55:38.261712"
+        },
+        {
+            "id": 1778764090441,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "To the Dogs",
+            "album": "Butchery",
+            "year": "2026",
+            "tags": [
+                "crust",
+                "death"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a3638847884_5.jpg",
+            "links": {
+                "Bandcamp": "https://tothedogs.bandcamp.com/album/butchery"
+            },
+            "likes": [],
+            "timestamp": "2026-05-14T13:08:10.441296"
+        },
+        {
+            "id": 1778757367340,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "Regent Death",
+            "album": "Hermetic Vibrations of the Cosmos - A Void_s Strain",
+            "year": "2026",
+            "tags": [
+                "black",
+                "death"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a2617029519_5.jpg",
+            "links": {
+                "Bandcamp": "https://maraproductions.bandcamp.com/album/hermetic-vibrations-of-the-cosmos-a-void-s-strain"
+            },
+            "likes": [],
+            "timestamp": "2026-05-14T11:16:07.340426"
+        },
+        {
+            "id": 1778750859305,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "Panopticon",
+            "album": "Det Hjems\u00f8kte Hjertet",
+            "year": "2026",
+            "tags": [
+                "black",
+                "prog"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a2339531541_5.jpg",
+            "links": {
+                "Bandcamp": "https://thetruepanopticon.bandcamp.com/album/det-hjems-kte-hjertet"
+            },
+            "likes": [],
+            "timestamp": "2026-05-14T09:27:39.305845"
+        },
+        {
+            "id": 1778665131941,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "Frozen Soul",
+            "album": "No Place Of Warmth (24-bit HD audio)",
+            "year": "2026",
+            "tags": [
+                "death"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a3717398947_5.jpg",
+            "links": {
+                "Bandcamp": "https://frozensoultx.bandcamp.com/album/no-place-of-warmth-24-bit-hd-audio"
+            },
+            "likes": [],
+            "timestamp": "2026-05-13T09:38:51.941571"
+        },
+        {
+            "id": 1780503056797,
+            "author": "Rafa_161616",
+            "co_authors": [],
+            "artist": "Worm",
+            "album": "Necropalace",
+            "year": "2026",
+            "tags": [
+                "black",
+                "doom"
+            ],
+            "cover_url": "https://i.scdn.co/image/ab67616d0000b2738f10b6f2fcac2404e84aa676",
+            "links": {
+                "Spotify": "https://open.spotify.com/album/4zI7O4eE92cRjGLwXc3Y1c"
+            },
+            "likes": [
+                "pephorror",
+                "metalmaniacsubtitulado"
+            ],
+            "timestamp": "2026-05-12T21:23:35.107655"
+        },
+        {
+            "id": 1778589569478,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "Iron Bitch",
+            "album": "Nephilim",
+            "year": "2026",
+            "tags": [
+                "heavy",
+                "thrash",
+                "power"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a4166189440_5.jpg",
+            "links": {
+                "Bandcamp": "https://ironbitch.bandcamp.com/album/nephilim-4"
+            },
+            "likes": [],
+            "timestamp": "2026-05-12T12:39:29.478360"
+        },
+        {
+            "id": 1778239399933,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "Skull Servant",
+            "album": "Seven Trumpets",
+            "year": "2026",
+            "tags": [
+                "doom",
+                "heavy",
+                "stoner"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a1452358282_5.jpg",
+            "links": {
+                "Bandcamp": "https://skullservantmetal.bandcamp.com/album/seven-trumpets"
+            },
+            "likes": [],
+            "timestamp": "2026-05-08T11:23:19.933109"
+        },
+        {
+            "id": 1777920366413,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "Candarian",
+            "album": "Trepanacion",
+            "year": "2026",
+            "tags": [
+                "death"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a4239563298_5.jpg",
+            "links": {
+                "Bandcamp": "https://mesacounojo.bandcamp.com/album/trepanacion"
+            },
+            "likes": [],
+            "timestamp": "2026-05-04T18:46:06.413277"
+        },
+        {
+            "id": 1777292795345,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "Cryptic Shift",
+            "album": "Overspace & Supertime",
+            "year": "2026",
+            "tags": [
+                "prog",
+                "death",
+                "thrash",
+                "scifi"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a0157159265_5.jpg",
+            "links": {
+                "Bandcamp": "https://cryptic-shift.bandcamp.com/album/overspace-supertime-2"
+            },
+            "likes": [
+                "guest",
+                "metalmaniacsubtitulado"
+            ],
+            "timestamp": "2026-04-27T12:26:35.345123"
+        },
+        {
+            "id": 1777279844217,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "Immolation",
+            "album": "Descent",
+            "year": "2026",
+            "tags": [
+                "death"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a3380958674_5.jpg",
+            "links": {
+                "Bandcamp": "https://immolation.bandcamp.com/album/descent"
+            },
+            "likes": [
+                "metalmaniacsubtitulado"
+            ],
+            "timestamp": "2026-04-27T08:50:44.217869"
+        },
+        {
+            "id": 1777014265581,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "Pissrot",
+            "album": "Absolute Form",
+            "year": "2026",
+            "tags": [
+                "death"
+            ],
+            "cover_url": "https://i.scdn.co/image/ab67616d0000b2730a07302c0ce86963c9892982",
+            "links": {
+                "Spotify": "https://open.spotify.com/intl-es/album/6TcZtEtSpPLtKaoKwUL1XO"
+            },
+            "likes": [],
+            "timestamp": "2026-04-24T07:04:25.581853"
+        },
+        {
+            "id": 1776857237305,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "Spirit Adrift",
+            "album": "Infinite Illumination",
+            "year": "2026",
+            "tags": [
+                "heavy",
+                "doom"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a2242448802_5.jpg",
+            "links": {
+                "Bandcamp": "https://20buckspin.bandcamp.com/album/infinite-illumination"
+            },
+            "likes": [],
+            "timestamp": "2026-04-22T11:27:17.305323"
+        },
+        {
+            "id": 1776182572461,
+            "author": "Rafa_161616",
+            "co_authors": [],
+            "artist": "Mortopsy",
+            "album": "Putrefactive States of the Human Form",
+            "year": "2026",
+            "tags": [
+                "Deathgrind"
+            ],
+            "cover_url": "https://i.scdn.co/image/ab67616d0000b27351033a29e726b36c95c0221b",
+            "links": {
+                "Spotify": "https://open.spotify.com/album/3Wp7FxARBKCkGhRRM9cWJp"
+            },
+            "likes": [
+                "pephorror"
+            ],
+            "timestamp": "2026-04-14T16:02:52.461995"
+        },
+        {
+            "id": 1775148885976,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "Cryptworm",
+            "album": "Infectious Pathological Waste",
+            "year": "2026",
+            "tags": [
+                "death"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a3809897957_5.jpg",
+            "links": {
+                "Bandcamp": "https://cryptworm.bandcamp.com/album/infectious-pathological-waste"
+            },
+            "likes": [],
+            "timestamp": "2026-04-02T16:54:45.976960"
+        },
+        {
+            "id": 1774744913711,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "Hellripper",
+            "album": "Coronach",
+            "year": "2026",
+            "tags": [
+                "black",
+                "speed",
+                "thrash"
+            ],
+            "cover_url": "https://i.scdn.co/image/ab67616d0000b2730a24a612fecd0504ca5ed83e",
+            "links": {
+                "Bandcamp": "https://hellripper.bandcamp.com/album/coronach-24-bit-hd-audio",
+                "Spotify": "https://open.spotify.com/album/3JvhmAMQcejr2pWQCyjx4p",
+                "Tidal": "https://tidal.com/album/483031715"
+            },
+            "likes": [
+                "headbanger"
+            ],
+            "timestamp": "2026-03-29T00:41:53.711518"
+        },
+        {
+            "id": 1774733164271,
+            "author": "headbanger",
+            "co_authors": [],
+            "artist": "Cadaveric Incubator",
+            "album": "Sermons Of The Devouring Dead",
+            "year": "2017",
+            "tags": [
+                "death",
+                "grind"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a2890846738_5.jpg",
+            "links": {
+                "Bandcamp": "https://cadaveric-incubator.bandcamp.com/album/sermons-of-the-devouring-dead"
+            },
+            "likes": [],
+            "timestamp": "2026-03-28T22:26:04.271196"
+        },
+        {
+            "id": 1774732956321,
+            "author": "headbanger",
+            "co_authors": [],
+            "artist": "Mulyfication",
+            "album": "Liquidity of Phantoms (EP)",
+            "year": "2026",
+            "tags": [
+                "black",
+                "death",
+                "grind",
+                "doom"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a2373971695_5.jpg",
+            "links": {
+                "Bandcamp": "https://dpswrmngbldmgk.bandcamp.com/album/liquidity-of-phantoms-ep"
+            },
+            "likes": [],
+            "timestamp": "2026-03-28T22:22:36.321376"
+        },
+        {
+            "id": 1774731719626,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "Witchfinder General",
+            "album": "Death Penalty",
+            "year": "1982",
+            "tags": [
+                "doom",
+                "heavy"
+            ],
+            "cover_url": "https://i.scdn.co/image/ab67616d0000b2739b8c61aafe4affaaed21550d",
+            "links": {
+                "Spotify": "https://open.spotify.com/intl-es/album/0yS2lTKkraQPfp81hYngc4?highlight=spotify:track:4J8xGefNDcDfOuvjJ1nIzq"
+            },
+            "likes": [
+                "metalmaniacsubtitulado"
+            ],
+            "timestamp": "2026-03-28T22:01:59.626023"
+        },
+        {
+            "id": 1774731670700,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "Insect Warfare",
+            "album": "World Extermination",
+            "year": "2009",
+            "tags": [
+                "grind",
+                "death"
+            ],
+            "cover_url": "https://i.scdn.co/image/ab67616d0000b273a33dd3576a53cee0f8c02651",
+            "links": {
+                "Spotify": "https://open.spotify.com/intl-es/album/6hfj38XYUJU7zR2qSYe13L"
+            },
+            "likes": [
+                "metalmaniacsubtitulado"
+            ],
+            "timestamp": "2026-03-28T22:01:10.700697"
+        },
+        {
+            "id": 1774731637213,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "To the Dogs",
+            "album": "Light the Fires",
+            "year": "2022",
+            "tags": [
+                "crust",
+                "death",
+                "deathpunk",
+                "punk"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a2042020706_5.jpg",
+            "links": {
+                "Bandcamp": "https://tothedogs.bandcamp.com/album/light-the-fires",
+                "Spotify": "https://open.spotify.com/intl-es/album/4jABscfFmDaMTkAbGM9lHP",
+                "Deezer": "https://www.deezer.com/es/album/322866817"
+            },
+            "likes": [],
+            "timestamp": "2026-03-28T22:00:37.213910"
+        },
+        {
+            "id": 1774731553105,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "Ossification",
+            "album": "The Perfect Specimen",
+            "year": "2026",
+            "tags": [
+                "death",
+                "brutaldeath",
+                "grind"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a0478463925_5.jpg",
+            "links": {
+                "Bandcamp": "https://ossificationmusic.bandcamp.com/album/the-perfect-specimen"
+            },
+            "likes": [],
+            "timestamp": "2026-03-28T21:59:13.105779"
+        },
+        {
+            "id": 1774731490794,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "Reverend Bizarre",
+            "album": "II: Crush the Insects",
+            "year": "2007",
+            "tags": [
+                "doom"
+            ],
+            "cover_url": "https://i.scdn.co/image/ab67616d0000b27356691c32277d91ccc2c7c87a",
+            "links": {
+                "Spotify": "https://open.spotify.com/intl-es/album/3TKzuNvSt6RzKV3YPveDAN"
+            },
+            "likes": [
+                "metalmaniacsubtitulado"
+            ],
+            "timestamp": "2026-03-28T21:58:10.794181"
+        },
+        {
+            "id": 1774731450254,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "Cemetery Urn",
+            "album": "Suffer the Fallen",
+            "year": "2023",
+            "tags": [
+                "death"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a0464870828_5.jpg",
+            "links": {
+                "Bandcamp": "https://cemetery-urn.bandcamp.com/album/suffer-the-fallen"
+            },
+            "likes": [],
+            "timestamp": "2026-03-28T21:57:30.254315"
+        },
+        {
+            "id": 1774731405456,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "Autonoesis",
+            "album": "Moon of Foul Magics",
+            "year": "2022",
+            "tags": [
+                "black",
+                "death",
+                "thrash"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a3691345199_5.jpg",
+            "links": {
+                "Bandcamp": "https://autonoesis.bandcamp.com/album/moon-of-foul-magics"
+            },
+            "likes": [],
+            "timestamp": "2026-03-28T21:56:45.456753"
+        },
+        {
+            "id": 1774731353338,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "Acid Witch",
+            "album": "Stoned",
+            "year": "2014",
+            "tags": [
+                "doom",
+                "death"
+            ],
+            "cover_url": "https://i.scdn.co/image/ab67616d0000b273175028f77fced8a015649825",
+            "links": {
+                "Spotify": "https://open.spotify.com/intl-es/album/4nIUuNY3bYGBWybwdoWXGh"
+            },
+            "likes": [
+                "metalmaniacsubtitulado"
+            ],
+            "timestamp": "2026-03-28T21:55:53.338570"
+        },
+        {
+            "id": 1774731315117,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "Pig Destroyer",
+            "album": "38 Counts of Battery (Reissue)",
+            "year": "2020",
+            "tags": [
+                "grind",
+                "death"
+            ],
+            "cover_url": "https://i.scdn.co/image/ab67616d0000b2731d32a7e8e2b80e37d6afd506",
+            "links": {
+                "Spotify": "https://open.spotify.com/intl-es/album/4ohGb6ygnLWJXHOyLSUt21"
+            },
+            "likes": [],
+            "timestamp": "2026-03-28T21:55:15.117049"
+        },
+        {
+            "id": 1774731273911,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "DML",
+            "album": "DiscordMeansLiberation",
+            "year": "2019",
+            "tags": [
+                "grind",
+                "crust",
+                "powerviolence"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a1539172492_5.jpg",
+            "links": {
+                "Bandcamp": "https://dmlgrind.bandcamp.com/album/discordmeansliberation"
+            },
+            "likes": [],
+            "timestamp": "2026-03-28T21:54:33.911288"
+        },
+        {
+            "id": 1774730792108,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "Mammon's Throne",
+            "album": "My Body to the Worms",
+            "year": "2026",
+            "tags": [
+                "death",
+                "doom",
+                "black"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a1763363627_5.jpg",
+            "links": {
+                "Bandcamp": "https://mammonsthrone.bandcamp.com/album/my-body-to-the-worms-2"
+            },
+            "likes": [],
+            "timestamp": "2026-03-28T21:46:32.108462"
+        },
+        {
+            "id": 1774724170416,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "EP by Phantom Witch | Spotify",
+            "album": "Phantom Witch",
+            "year": "2007",
+            "tags": [
+                "thrash"
+            ],
+            "cover_url": "https://i.scdn.co/image/ab67616d0000b273baff51fa0b9856959da0e7cc",
+            "links": {
+                "Spotify": "https://open.spotify.com/intl-es/album/0CCAobsCBMcTaKqstz3YJT"
+            },
+            "likes": [],
+            "timestamp": "2026-03-28T19:56:10.416418"
+        },
+        {
+            "id": 1774724140447,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "Deteriorot",
+            "album": "Echoes from the Past",
+            "year": "2023",
+            "tags": [
+                "death"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a0097403680_5.jpg",
+            "links": {
+                "Bandcamp": "https://deteriorotofficial.bandcamp.com/album/echoes-from-the-past"
+            },
+            "likes": [],
+            "timestamp": "2026-03-28T19:55:40.447844"
+        },
+        {
+            "id": 1774724041457,
+            "author": "Rafa_161616",
+            "co_authors": [],
+            "artist": "Barbarian",
+            "album": "The Reek of God",
+            "year": "2026",
+            "tags": [
+                "black",
+                "thrash"
+            ],
+            "cover_url": "https://i.scdn.co/image/ab67616d0000b27313cde926a9cb369e819b78cd",
+            "links": {
+                "Spotify": "https://open.spotify.com/intl-es/album/5Inyf0s51rlfgWhciJ89Ns"
+            },
+            "likes": [
+                "pephorror"
+            ],
+            "timestamp": "2026-03-28T19:54:01.457440"
+        },
+        {
+            "id": 1774723975233,
+            "author": "Rafa_161616",
+            "co_authors": [],
+            "artist": "Afsky",
+            "album": "Faellesskab",
+            "year": "2025",
+            "tags": [
+                "black"
+            ],
+            "cover_url": "https://i.scdn.co/image/ab67616d0000b27345972051be51139e704e89ff",
+            "links": {
+                "Spotify": "https://open.spotify.com/intl-es/album/5X52puMa4KqObGI8VIlzdf"
+            },
+            "likes": [
+                "pephorror",
+                "metalmaniacsubtitulado"
+            ],
+            "timestamp": "2026-03-28T19:52:55.233201"
+        },
+        {
+            "id": 1774723848751,
+            "author": "Rafa_161616",
+            "co_authors": [],
+            "artist": "Scour",
+            "album": "Gold",
+            "year": "2025",
+            "tags": [
+                "black",
+                "death"
+            ],
+            "cover_url": "https://i.scdn.co/image/ab67616d0000b273ffe798b20e06f58899208cf6",
+            "links": {
+                "Spotify": "https://open.spotify.com/intl-es/album/3PhM7A9vJSl7aivTf6n5PA"
+            },
+            "likes": [
+                "pephorror"
+            ],
+            "timestamp": "2026-03-28T19:50:48.751990"
+        },
+        {
+            "id": 1774723811704,
+            "author": "Rafa_161616",
+            "co_authors": [],
+            "artist": "URN",
+            "album": "Demon Steel",
+            "year": "2025",
+            "tags": [
+                "black",
+                "thrash"
+            ],
+            "cover_url": "https://i.scdn.co/image/ab67616d0000b2736a151d5a4de74b5206c6b98b",
+            "links": {
+                "Spotify": "https://open.spotify.com/intl-es/album/0KrQPE6tU2gRk2Qi0dnM5L"
+            },
+            "likes": [
+                "pephorror"
+            ],
+            "timestamp": "2026-03-28T19:50:11.705536"
+        },
+        {
+            "id": 1774723717944,
+            "author": "MorbidFraguel",
+            "co_authors": [],
+            "artist": "Concussed",
+            "album": "Demo 2026",
+            "year": "2026",
+            "tags": [
+                "death"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a3431911796_5.jpg",
+            "links": {
+                "Bandcamp": "https://carrionchalice.bandcamp.com/album/demo-2026"
+            },
+            "likes": [],
+            "timestamp": "2026-03-28T19:48:37.944274"
+        },
+        {
+            "id": 1774723625108,
+            "author": "MorbidFraguel",
+            "co_authors": [],
+            "artist": "Autopsy",
+            "album": "Severed Survival",
+            "year": "1989",
+            "tags": [
+                "death",
+                "brutaldeath"
+            ],
+            "cover_url": "https://i.scdn.co/image/ab67616d0000b273d9b186a5d1ff028b25e1cbe9",
+            "links": {
+                "Spotify": "https://open.spotify.com/intl-es/album/5i6PUB2bxLnBoXWSfPmEvt"
+            },
+            "likes": [
+                "pephorror",
+                "metalmaniacsubtitulado"
+            ],
+            "timestamp": "2026-03-28T19:47:05.108363"
+        },
+        {
+            "id": 1774723550646,
+            "author": "MorbidFraguel",
+            "co_authors": [],
+            "artist": "Converge",
+            "album": "Love Is Not Enough",
+            "year": "2026",
+            "tags": [
+                "metalcore"
+            ],
+            "cover_url": "https://i.scdn.co/image/ab67616d0000b2734576b3c0d15b1200011f1dea",
+            "links": {
+                "Spotify": "https://open.spotify.com/intl-es/album/1ZiHuZUECf9saUhmv8vYxm"
+            },
+            "likes": [
+                "metalmaniacsubtitulado"
+            ],
+            "timestamp": "2026-03-28T19:45:50.646577"
+        },
+        {
+            "id": 1774723498608,
+            "author": "MorbidFraguel",
+            "co_authors": [],
+            "artist": "Entombed",
+            "album": "Left Hand Path",
+            "year": "1990",
+            "tags": [
+                "death",
+                "deathnroll"
+            ],
+            "cover_url": "https://i.scdn.co/image/ab67616d0000b273731794970611e9e768f5ae86",
+            "links": {
+                "Spotify": "https://open.spotify.com/intl-es/album/5nrZejD99ZmAXrmrouIJcU"
+            },
+            "likes": [
+                "pephorror",
+                "metalmaniacsubtitulado"
+            ],
+            "timestamp": "2026-03-28T19:44:58.608690"
+        },
+        {
+            "id": 1774723427771,
+            "author": "MorbidFraguel",
+            "co_authors": [],
+            "artist": "Mainbrain",
+            "album": "Jawbreaker",
+            "year": "2022",
+            "tags": [
+                "death",
+                "brutaldeath"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a3774863864_5.jpg",
+            "links": {
+                "Bandcamp": "https://mainbrain.bandcamp.com/album/jawbreaker"
+            },
+            "likes": [],
+            "timestamp": "2026-03-28T19:43:47.771279"
+        },
+        {
+            "id": 1774723352884,
+            "author": "MorbidFraguel",
+            "co_authors": [],
+            "artist": "Exciter",
+            "album": "Long Live the Loud",
+            "year": "1985",
+            "tags": [
+                "speed",
+                "thrash",
+                "heavy"
+            ],
+            "cover_url": "https://i.scdn.co/image/ab67616d0000b2735bdd40c089903ba1707531e0",
+            "links": {
+                "Spotify": "https://open.spotify.com/intl-es/album/5YqI0v6XE80A0KuD9svEJL"
+            },
+            "likes": [
+                "metalmaniacsubtitulado"
+            ],
+            "timestamp": "2026-03-28T19:42:32.884825"
+        },
+        {
+            "id": 1774723283555,
+            "author": "MorbidFraguel",
+            "co_authors": [],
+            "artist": "Rotten Sound",
+            "album": "Mass Extinction",
+            "year": "2025",
+            "tags": [
+                "grind",
+                "death"
+            ],
+            "cover_url": "https://i.scdn.co/image/ab67616d0000b2732f3337bf0ee13f10e350d265",
+            "links": {
+                "Spotify": "https://open.spotify.com/intl-es/album/1lF8vq7rHFUMtHAvcOHHPI"
+            },
+            "likes": [],
+            "timestamp": "2026-03-28T19:41:23.555770"
+        },
+        {
+            "id": 1774723238078,
+            "author": "MorbidFraguel",
+            "co_authors": [],
+            "artist": "Godflesh",
+            "album": "Godflesh",
+            "year": "1988",
+            "tags": [
+                "industrial",
+                "experimental",
+                "postmetal"
+            ],
+            "cover_url": "https://i.scdn.co/image/ab67616d0000b27397b95f3280c489dc8becc2e1",
+            "links": {
+                "Spotify": "https://open.spotify.com/intl-es/album/41Cm2L0F3Vmzp5VcrmCxKc"
+            },
+            "likes": [],
+            "timestamp": "2026-03-28T19:40:38.078679"
+        },
+        {
+            "id": 1774723157757,
+            "author": "MorbidFraguel",
+            "co_authors": [],
+            "artist": "Incremate",
+            "album": "Tyrannously Massacre",
+            "year": "2019",
+            "tags": [
+                "death",
+                "brutaldeath"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a2752579880_5.jpg",
+            "links": {
+                "Bandcamp": "https://brutalreignproductions.bandcamp.com/album/tyrannously-massacre"
+            },
+            "likes": [],
+            "timestamp": "2026-03-28T19:39:17.757338"
+        },
+        {
+            "id": 1774722229721,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "Bent Sea",
+            "album": "The Dormant Ruin",
+            "year": "2025",
+            "tags": [
+                "grind",
+                "death"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a1780281286_5.jpg",
+            "links": {
+                "Bandcamp": "https://bentsea.bandcamp.com/album/the-dormant-ruin"
+            },
+            "likes": [],
+            "timestamp": "2026-03-28T19:23:49.721140"
+        },
+        {
+            "id": 1774722168437,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "OUTRAGE",
+            "album": "Life Until Deaf",
+            "year": "1995",
+            "tags": [
+                "thrash"
+            ],
+            "cover_url": "https://i.scdn.co/image/ab67616d0000b2734a2d0b0f040e7cc1bbf7555c",
+            "links": {
+                "Spotify": "https://open.spotify.com/intl-es/album/4RE3G5KyWHilFOLYYNtx53"
+            },
+            "likes": [],
+            "timestamp": "2026-03-28T19:22:48.437011"
+        },
+        {
+            "id": 1774721535055,
+            "author": "pephorror",
+            "co_authors": [
+                "headbanger"
+            ],
+            "artist": "Sidious",
+            "album": "Malefic Necropolis",
+            "year": "2026",
+            "tags": [
+                "black"
+            ],
+            "cover_url": "https://i.scdn.co/image/ab67616d0000b27376da4154054762022605a275",
+            "links": {
+                "Spotify": "https://open.spotify.com/intl-es/album/6vHdNXbuLMM0di9mjfteMc",
+                "Bandcamp": "https://sidious.bandcamp.com/album/malefic-necropolis"
+            },
+            "likes": [],
+            "timestamp": "2026-03-28T19:12:15.055322"
+        },
+        {
+            "id": 1774721269967,
+            "author": "pephorror",
+            "co_authors": [],
+            "artist": "Te Ruki",
+            "album": "Marako Te Ruki",
+            "year": "2022",
+            "tags": [
+                "black",
+                "atmosphericblack",
+                "death"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a1717463105_5.jpg",
+            "links": {
+                "Bandcamp": "https://teruki.bandcamp.com/album/marako-te-ruki"
+            },
+            "likes": [],
+            "timestamp": "2026-03-28T19:07:49.967985"
+        },
+        {
+            "id": 1774717678175,
+            "author": "pephorror",
+            "artist": "Agriculture",
+            "album": "The Spiritual Sound",
+            "year": "2025",
+            "tags": [
+                "black",
+                "postmetal",
+                "postblack"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a0401935823_5.jpg",
+            "links": {
+                "Bandcamp": "https://agriculturemusic.bandcamp.com/album/the-spiritual-sound",
+                "Spotify": "https://open.spotify.com/album/4HxzA7GFGtbcLiCNNd4AmZ?si=y1KSBgTXRleMW8-s9U02Nw"
+            },
+            "likes": [],
+            "timestamp": "2026-03-28T18:07:58.175090",
+            "co_authors": [
+                "headbanger"
+            ]
+        },
+        {
+            "id": 1774717616369,
+            "author": "pephorror",
+            "artist": "Maysaloon",
+            "album": "A Lip to Earth, A Lip to Heaven and A Tongue to the Stars",
+            "year": "2021",
+            "tags": [
+                "black",
+                "death"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a0057765235_5.jpg",
+            "links": {
+                "Bandcamp": "https://maysaloon.bandcamp.com/album/a-lip-to-earth-a-lip-to-heaven-and-a-tongue-to-the-stars"
+            },
+            "likes": [],
+            "timestamp": "2026-03-28T18:06:56.369443"
+        },
+        {
+            "id": 1774717551825,
+            "author": "pephorror",
+            "artist": "Thy Antichrist",
+            "album": "Human Pandemonium",
+            "year": "2008",
+            "tags": [
+                "black"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a3810458644_5.jpg",
+            "links": {
+                "Bandcamp": "https://thyantichrist.bandcamp.com/album/human-pandemonium"
+            },
+            "likes": [],
+            "timestamp": "2026-03-28T18:05:51.825677"
+        },
+        {
+            "id": 1774717490966,
+            "author": "pephorror",
+            "artist": "Exx\u00fbl",
+            "album": "Sealed Into None",
+            "year": "2026",
+            "tags": [
+                "doom",
+                "heavy",
+                "epic"
+            ],
+            "cover_url": "https://i.scdn.co/image/ab67616d0000b273e9085de2849878bfe9a03a18",
+            "links": {
+                "Spotify": "https://open.spotify.com/intl-es/album/2KdSdAmCrO5UQXW50y0Q32"
+            },
+            "likes": [
+                "metalmaniacsubtitulado"
+            ],
+            "timestamp": "2026-03-28T18:04:50.966927"
+        },
+        {
+            "id": 1780825356916,
+            "author": "pephorror",
+            "artist": "Casket",
+            "album": "In the Long Run We Are All Dead",
+            "year": "2025",
+            "tags": [
+                "death",
+                "grind",
+                "thrash"
+            ],
+            "cover_url": "https://i.scdn.co/image/ab67616d0000b27343c4c67137083cd79e75d2bc",
+            "links": {
+                "Bandcamp": "https://casketdeath.bandcamp.com/album/in-the-long-run-we-are-all-dead",
+                "Spotify": "https://open.spotify.com/intl-es/album/0Ao88LoVndgw2snU2X2Mi7"
+            },
+            "likes": [],
+            "timestamp": "2026-03-28T18:03:48.742145"
+        },
+        {
+            "id": 1774717380440,
+            "author": "pephorror",
+            "artist": "New Mexican Doom Cult",
+            "album": "Ziggurat",
+            "year": "2026",
+            "tags": [
+                "doom",
+                "stoner",
+                "sludge"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a2750491469_5.jpg",
+            "links": {
+                "Bandcamp": "https://newmexicandoomcult.bandcamp.com/album/ziggurat"
+            },
+            "likes": [],
+            "timestamp": "2026-03-28T18:03:00.440908"
+        },
+        {
+            "id": 1774717265918,
+            "author": "pephorror",
+            "artist": "Furi Helium",
+            "album": "No Altar Stands Eternal",
+            "year": "2026",
+            "tags": [
+                "thrash"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a1646300641_5.jpg",
+            "links": {
+                "Bandcamp": "https://furihelium.bandcamp.com/album/no-altar-stands-eternal"
+            },
+            "likes": [],
+            "timestamp": "2026-03-28T18:01:05.918656"
+        },
+        {
+            "id": 1774717192229,
+            "author": "pephorror",
+            "artist": "Bad Beat",
+            "album": "EP 2025",
+            "year": "2025",
+            "tags": [
+                "hardcore",
+                "punk"
+            ],
+            "cover_url": "https://i.scdn.co/image/ab67616d0000b273481a8625ca856281a44e5392",
+            "links": {
+                "Spotify": "https://open.spotify.com/intl-es/album/4NrOcfWGZwG14a2LtH4N61"
+            },
+            "likes": [],
+            "timestamp": "2026-03-28T17:59:52.229946"
+        },
+        {
+            "id": 1774717130839,
+            "author": "pephorror",
+            "artist": "Lipoma",
+            "album": "No Cure for the Sick",
+            "year": "2025",
+            "tags": [
+                "grind",
+                "death",
+                "gore"
+            ],
+            "cover_url": "https://i.scdn.co/image/ab67616d0000b2730236eb98979a453a5dbb3223",
+            "links": {
+                "Spotify": "https://open.spotify.com/intl-es/album/71EFawymPhWOa710Mzvp4L?highlight=spotify:track:4H9yBxGNLJshscwPto8Jb7"
+            },
+            "likes": [],
+            "timestamp": "2026-03-28T17:58:50.839225"
+        },
+        {
+            "id": 1774717021896,
+            "author": "pephorror",
+            "artist": "Putrid Offal",
+            "album": "Obliterated Life",
+            "year": "2025",
+            "tags": [
+                "death",
+                "grind"
+            ],
+            "cover_url": "https://i.scdn.co/image/ab67616d0000b27370c95658a715c5dddc3de7bc",
+            "links": {
+                "Spotify": "https://open.spotify.com/intl-es/album/5gCkK22jVuNYWgrW5mBUBP"
+            },
+            "likes": [],
+            "timestamp": "2026-03-28T17:57:01.896241"
+        },
+        {
+            "id": 1774716974062,
+            "author": "pephorror",
+            "artist": "Blut Aus Nord",
+            "album": "Ethereal Horizons",
+            "year": "2025",
+            "tags": [
+                "black",
+                "atmosphericblack"
+            ],
+            "cover_url": "https://i.scdn.co/image/ab67616d0000b273c6c57d988a53e09791aa9a70",
+            "links": {
+                "Spotify": "https://open.spotify.com/intl-es/album/4cyRxj0LY8DevLLfVEg0pX"
+            },
+            "likes": [
+                "metalmaniacsubtitulado"
+            ],
+            "timestamp": "2026-03-28T17:56:14.062768"
+        },
+        {
+            "id": 1787323904374,
+            "author": "pephorror",
+            "artist": "Lord Belial",
+            "album": "Unholy Trinity",
+            "year": "2025",
+            "tags": [
+                "black",
+                "melodic"
+            ],
+            "cover_url": "https://i.scdn.co/image/ab67616d0000b273f537c9914e5c06203a3d2e76",
+            "links": {
+                "Spotify": "https://open.spotify.com/intl-es/album/1wuHZMvp6g90uxNdYZDU1Y?highlight=spotify:track:3mUpdWklPXTbeMf6C9Lwn6"
+            },
+            "likes": [
+                "metalmaniacsubtitulado"
+            ],
+            "timestamp": "2026-03-28T17:55:22.447988"
+        },
+        {
+            "id": 1795896866599,
+            "author": "pephorror",
+            "artist": "Hooded Menace",
+            "album": "Lachrymose Monuments Of Obscuration",
+            "year": "2025",
+            "tags": [
+                "death",
+                "doom"
+            ],
+            "cover_url": "https://i.scdn.co/image/ab67616d0000b273797b707115f67144362144d6",
+            "links": {
+                "Spotify": "https://open.spotify.com/intl-es/album/4tO1Ms6azDZNgy7pAOJt7R?highlight=spotify:track:0uSqUkssvQ2vp66MAmuMmy"
+            },
+            "likes": [
+                "metalmaniacsubtitulado"
+            ],
+            "timestamp": "2026-03-28T17:51:29.146168"
+        },
+        {
+            "id": 1774716568115,
+            "author": "pephorror",
+            "artist": "Desaster",
+            "album": "Kill All Idols",
+            "year": "2025",
+            "tags": [
+                "black",
+                "thrash"
+            ],
+            "cover_url": "https://i.scdn.co/image/ab67616d0000b2735476e60a3562ead9983def92",
+            "links": {
+                "Spotify": "https://open.spotify.com/intl-es/album/5QJybuSOhZKUjfzaXxugwP?highlight=spotify:track:77lalU7Mo1kpBopknSPMgB"
+            },
+            "likes": [
+                "metalmaniacsubtitulado"
+            ],
+            "timestamp": "2026-03-28T17:49:28.115370"
+        },
+        {
+            "id": 1774716456878,
+            "author": "pephorror",
+            "artist": "Astral Moon",
+            "album": "Deus Ex Machina",
+            "year": "2025",
+            "tags": [
+                "doom",
+                "stoner"
+            ],
+            "cover_url": "https://i.scdn.co/image/ab67616d0000b273f7b6766a14759ce75e419e1b",
+            "links": {
+                "Spotify": "https://open.spotify.com/intl-es/album/7fpArtiBHVDT9IoVXqcpR8"
+            },
+            "likes": [],
+            "timestamp": "2026-03-28T17:47:36.878648"
+        },
+        {
+            "id": 1774716401911,
+            "author": "pephorror",
+            "artist": "Coroner",
+            "album": "Dissonance Theory",
+            "year": "2025",
+            "tags": [
+                "thrash",
+                "technical",
+                "progressive"
+            ],
+            "cover_url": "https://i.scdn.co/image/ab67616d0000b273db90869d5797b6e55cc9ea2e",
+            "links": {
+                "Spotify": "https://open.spotify.com/intl-es/album/4ZJDnfve8rHn1kH8J2jNpS",
+                "Bandcamp": "https://coronerofficial.bandcamp.com/album/dissonance-theory-24-bit-hd-audio"
+            },
+            "likes": [
+                "metalmaniacsubtitulado"
+            ],
+            "timestamp": "2026-03-28T17:46:41.911424"
+        },
+        {
+            "id": 1774707937971,
+            "author": "pephorror",
+            "artist": "Kevlar Skin",
+            "album": "Necroroid",
+            "year": "2020",
+            "tags": [
+                "death",
+                "brutal"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a2013998171_5.jpg",
+            "links": {
+                "Bandcamp": "https://kevlarskin.bandcamp.com/album/necroroid"
+            },
+            "likes": [
+                "headbanger"
+            ],
+            "timestamp": "2026-03-28T15:25:37.971337"
+        },
+        {
+            "id": 1774706783728,
+            "author": "pephorror",
+            "artist": "Wisdom",
+            "album": "Podre",
+            "year": "2011",
+            "tags": [
+                "death",
+                "grind"
+            ],
+            "cover_url": "https://f4.bcbits.com/img/a3983354511_5.jpg",
+            "links": {
+                "Bandcamp": "https://wisdominferno.bandcamp.com/album/podre"
+            },
+            "likes": [],
+            "timestamp": "2026-03-28T15:06:23.728558"
+        }
+    ],
+    "gigs": [
+        {
+            "id": 1778327100034,
+            "author": "pephorror",
+            "type": "Gig",
+            "date": "2026-05-09",
+            "end_date": "",
+            "bands": "Silver + Hunger",
+            "venue": "Sala Even",
+            "city": "Sevilla",
+            "country": "Spain",
+            "extra_info": "",
+            "ticket_url": "https://entradium.com/events/silver-hunter-en-sevilla-sevilla",
+            "timestamp": "2026-05-09T11:45:00.034058"
+        },
+        {
+            "id": 1778327337891,
+            "author": "pephorror",
+            "type": "Gig",
+            "date": "2026-05-23",
+            "end_date": "",
+            "bands": "Palacio Metal Fest",
+            "venue": "Parque de las Marismas",
+            "city": "Los Palacios y Villafranca, Sevilla",
+            "country": "Spain",
+            "extra_info": "Demonical + Speedemon + Legion DC + Grinpad + Patxa + Inxight + Proyecto Mondraker + The Zeronaut",
+            "ticket_url": "https://entradium.com/events/palacio-metal-fest-xi",
+            "timestamp": "2026-05-09T11:48:57.891890"
+        },
+        {
+            "id": 1778327430250,
+            "author": "pephorror",
+            "type": "Gig",
+            "date": "2026-06-01",
+            "end_date": "",
+            "bands": "Malevolence + Nasty + Brothers Till We Die",
+            "venue": "Sala Custom",
+            "city": "Sevilla",
+            "country": "Spain",
+            "extra_info": "",
+            "ticket_url": "https://www.resurrectionfest.es/route/malevolence-tour-2026/",
+            "timestamp": "2026-05-09T11:50:30.250374"
+        },
+        {
+            "id": 1778327531795,
+            "author": "pephorror",
+            "type": "Gig",
+            "date": "2026-08-06",
+            "end_date": "",
+            "bands": "Helloween + Obus + Mot\u00f6rhits",
+            "venue": "Concert Music Festival",
+            "city": "Chiclanda de la Frontera, C\u00e1diz",
+            "country": "Spain",
+            "extra_info": "",
+            "ticket_url": "https://www.ticketmaster.es/event/helloween--obus--motorhits-concert-music-festival-2026-entradas/1146488578?clickId=yAnxXXwPFxyZRI63tB1-K0abUkuUgIVBh2kqVw0&irgwc=1&afsrc=1",
+            "timestamp": "2026-05-09T11:52:11.795670"
+        },
+        {
+            "id": 1778327598240,
+            "author": "pephorror",
+            "type": "Gig",
+            "date": "2026-08-08",
+            "end_date": "",
+            "bands": "In Flames + Gaerea + Employed To Serve",
+            "venue": "Sala Custom",
+            "city": "Sevilla",
+            "country": "Spain",
+            "extra_info": "",
+            "ticket_url": "https://www.resurrectionfest.es/route/in-flames-tour-2026/",
+            "timestamp": "2026-05-09T11:53:18.240552"
+        }
+    ]
+}
